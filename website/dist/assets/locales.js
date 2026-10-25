@@ -974,3 +974,20 @@ Object.assign(globalThis.PhiloLocales.fr, {
   "View on Zenodo": "Consulter sur Zenodo",
   "Read the paper on Zenodo (English, opens in a new tab)": "Lire l’article sur Zenodo (en anglais, ouverture dans un nouvel onglet)"
 });
+
+// LSV working monograph, Zenodo edition.
+Object.assign(globalThis.PhiloLocales.fr, {
+  "Books and research by Romain Dufetelle and a project on Spinoza’s Ethics.": "Livres et recherches de Romain Dufetelle et projet sur l’Éthique de Spinoza.",
+  "Books, research and a project on Spinoza’s Ethics.": "Livres, recherches et projet sur l’Éthique de Spinoza.",
+  "Books and research": "Livres et recherches",
+  "WORKING MONOGRAPH / MATHEMATICAL FINANCE": "MONOGRAPHIE DE TRAVAIL / MATHÉMATIQUES FINANCIÈRES",
+  "Local Stochastic Volatility Models: Theory, Calibration and Numerical Methods": "Local Stochastic Volatility Models: Theory, Calibration and Numerical Methods",
+  "Romain Dufetelle · 2026 · Version 0.21": "Romain Dufetelle · 2026 · Version 0.21",
+  "A working monograph connecting the theory of local stochastic volatility models with calibration and numerical practice: weak existence, conditional entropy, particle and density methods, variance reduction and derivative pricing.": "Une monographie de travail reliant la théorie des modèles de volatilité locale stochastique à la calibration et à la pratique numérique : existence faible, entropie conditionnelle, méthodes particulaires et de densité, réduction de variance et valorisation des produits dérivés.",
+  "Numerical methods": "Méthodes numériques",
+  "Zenodo · Book · English": "Zenodo · Livre · Anglais",
+  "Read the book on Zenodo (English, opens in a new tab)": "Lire le livre sur Zenodo (en anglais, ouverture dans un nouvel onglet)",
+  "Open working manuscript · Not peer reviewed · CC BY 4.0": "Manuscrit de travail en accès libre · Non évalué par les pairs · CC BY 4.0",
+  "DOI:": "DOI :",
+  "10.5281/zenodo.23647895": "10.5281/zenodo.23647895"
+});
