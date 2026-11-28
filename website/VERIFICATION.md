@@ -34,3 +34,21 @@ independent accessibility audit have not been performed.
 The manuscripts remain identified as working documents, not peer-reviewed
 publications. The assembled Lean result concerns the real-valued G0 branch;
 it does not claim full formalization of every Heston or other book application.
+
+## Self-contained existence statement
+
+The home page and mathematical catalogue now share one complete, bilingual
+statement derived from `original_calibrated_weak_existence` and its point-initial
+specialization. The growth class, coefficient domains, weak derivatives, initial
+integrability, scalar target, full SDE, conditioning, calibration, regularity
+and martingale conclusion are written out. Exact declaration and structure
+links provide the correspondence. No local Lipschitz or classical derivative
+assumption has been imported from the book into this Lean statement.
+
+The initial law version retains precisely the Gaussian factor budget and first
+exponential price moment of the terminal theorem. No strict positivity of the
+scalar density or strong uniqueness conclusion is added. This is a presentation
+change; no Lean proof term was modified.
+
+All eight website checks passed. English/French content and formula preservation
+were checked in the browser, with no page-wide overflow at 1280 or 375 pixels.

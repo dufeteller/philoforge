@@ -51,7 +51,7 @@ test('Classical and LSV attributions retain distinct bibliographical sources', (
 test('The catalogue renders all formulas and supports direct result links', () => {
   const html = read('dist/lean/index.html');
   assert.equal((html.match(/data-result data-kind=/g) || []).length, 55);
-  assert.equal((html.match(/class="katex-display"/g) || []).length, 55);
+  assert.ok((html.match(/class="katex-display"/g) || []).length >= 55);
   assert.ok((html.match(/<math /g) || []).length >= 55);
   assert.doesNotMatch(html, /katex-error|NaN|undefined/);
   for (const e of entries) assert.ok(html.includes(`id="${e.id}"`));
@@ -112,5 +112,28 @@ test('Foreground colours meet AA normal-text contrast against the paper backgrou
   for (const colour of ['29251f', '655b4b', '651f26']) {
     const ratio = (luminance('f5f1e7') + .05) / (luminance(colour) + .05);
     assert.ok(ratio >= 4.5, colour + ': ' + ratio);
+  }
+});
+
+
+test('The main Lean theorem is self-contained on both reading surfaces', () => {
+  for (const page of ['index.html', 'lean/index.html']) {
+    const html = read('dist/' + page);
+    const theorem = html.slice(html.indexOf('<article class="selected-theorem complete-theorem"'), html.indexOf('</article>', html.indexOf('<article class="selected-theorem complete-theorem"')));
+    assert.ok(theorem.includes('Growth notation, defined here'));
+    assert.ok(theorem.includes('Complete hypotheses'));
+    assert.ok(theorem.includes('Coefficient domains'));
+    assert.ok(theorem.includes('Initial integrability assumptions'));
+    assert.ok(theorem.includes('Complete calibrated stochastic differential system'));
+    assert.ok(theorem.includes('Scalar target diffusion'));
+    assert.ok(theorem.includes('Occupation measure identity'));
+    assert.ok(theorem.includes('Positive-time global spatial Sobolev regularity'));
+    assert.ok(theorem.includes('True price martingale.'));
+    assert.ok(theorem.includes('No time derivative, derivative of b, price derivative of ρ'));
+    assert.ok(theorem.includes('original_calibrated_weak_existence_point'));
+    assert.ok(theorem.includes('ClassicalSourceDerivatives'));
+    assert.ok(theorem.includes('Hypothèses complètes'));
+    assert.doesNotMatch(theorem, /strictly positive density|unique strong solution|locally Lipschitz in/);
+    assert.doesNotMatch(theorem, /katex-error|undefined/);
   }
 });
