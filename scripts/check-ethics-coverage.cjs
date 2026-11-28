@@ -2,7 +2,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const assert = require('node:assert/strict');
-const corpus = require('../website/dist/data/ethics.json');
+const corpus = require('../website/archive/pre-cv-2026-11-28/dist/data/ethics.json');
 const propositions = corpus.items.filter(item => item.kind === 'Proposition');
 assert.equal(propositions.length, 259);
 const rows = propositions.map(item => {

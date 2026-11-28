@@ -12,3 +12,7 @@ dist/
 !website/dist/**
 .wrangler/
 .dev.vars
+
+# Retained historical website sources; excluded from the deployed assets.
+!website/archive/pre-cv-2026-11-28/dist/
+!website/archive/pre-cv-2026-11-28/dist/**

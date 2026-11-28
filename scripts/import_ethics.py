@@ -99,10 +99,10 @@ for item in items:
     if item['id'] in extended_scopes:
         item['formalScope'], item['theorem'] = extended_scopes[item['id']]
         item['status'] = 'lean-checked'
-translations = json.loads((Path(__file__).resolve().parents[1]/'website/dist/data/ethics-fr.json').read_text())
+translations = json.loads((Path(__file__).resolve().parents[1]/'website/archive/pre-cv-2026-11-28/dist/data/ethics-fr.json').read_text())
 for item in items:
     if item['id'] in translations: item['translations'] = {'fr': translations[item['id']]}
 result={'edition':{'title':'Ethics','author':'Benedict de Spinoza','translator':'R. H. M. Elwes','gutenbergId':3800,'source':'https://www.gutenberg.org/files/3800/3800-h/3800-h.htm','sha256':hashlib.sha256(raw).hexdigest(),'license':'Public-domain translation; source edition and Project Gutenberg terms linked.','normalization':'HTML stripped; whitespace normalized; original spelling retained.'},'parts':[{'id':n,'title':title,'propositions':c} for n,(title,c) in enumerate(zip(['Concerning God','The nature and origin of the mind','The origin and nature of the emotions','Human bondage, or the strength of the emotions','The power of the understanding, or human freedom'],counts),1)],'items':items}
-out=Path(__file__).resolve().parents[1]/'website/dist/data/ethics.json'
+out=Path(__file__).resolve().parents[1]/'website/archive/pre-cv-2026-11-28/dist/data/ethics.json'
 out.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
 print(f'Imported {len(items)} entries; {sum(counts)} propositions across all five parts.')

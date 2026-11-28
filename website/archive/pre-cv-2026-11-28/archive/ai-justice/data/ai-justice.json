@@ -1,0 +1,1074 @@
+{
+  "version": 2,
+  "title": "AI, property and democratic justice",
+  "leanVersion": "4.34.1",
+  "numberDomain": "Rat",
+  "defaultSelection": [
+    "D1",
+    "J1",
+    "J3",
+    "H1",
+    "H2"
+  ],
+  "premises": [
+    {
+      "id": "J1",
+      "kind": "principle",
+      "title": "Equal liberties and democratic standing",
+      "text": "An admissible regime is feasible, respects equal fundamental liberties and permits effective democratic control. Ownership, employment and cognitive ability do not determine civic standing."
+    },
+    {
+      "id": "J2",
+      "kind": "principle",
+      "title": "Optional strengthening: priority to the least advantaged",
+      "text": "Maximin justice maximizes Q, the lowest needs-adjusted access, among admissible regimes. This stronger interpretation implies the sufficiency commitment, but is not required by it. Existence of a maximum is not assumed."
+    },
+    {
+      "id": "H1",
+      "kind": "hypothesis",
+      "title": "A sufficient admissible alternative",
+      "text": "There is a feasible alternative that respects the same liberties and democratic requirements and covers every person’s essential needs."
+    },
+    {
+      "id": "H2",
+      "kind": "hypothesis",
+      "title": "Actual essential deprivation",
+      "text": "At least one person receives less than their essential-needs threshold in the regime under examination."
+    },
+    {
+      "id": "H3",
+      "kind": "hypothesis",
+      "title": "Strict institutional superiority",
+      "text": "A specified admissible regime has a strictly higher Q than every other admissible regime. This performance hypothesis must be established independently."
+    },
+    {
+      "id": "H4",
+      "kind": "hypothesis",
+      "title": "Rising capital income, fixed ownership",
+      "text": "Capital income rises between two periods, ownership shares stay fixed and there is no collective redistribution. Quantities represent real access, including price effects."
+    },
+    {
+      "id": "H5",
+      "kind": "hypothesis",
+      "title": "Fixed output and divisible resources",
+      "text": "The population is finite and nonempty, needs are positive, total access is bounded by Y and proportional allocations are feasible without changing output."
+    },
+    {
+      "id": "H6",
+      "kind": "hypothesis",
+      "title": "Equal labor income and a nonowner",
+      "text": "Compare a nonowner in a private regime with equal labor incomes and a collective regime with equal allocations. Population and private output are positive; needs are identical for the needs comparison."
+    },
+    {
+      "id": "H7",
+      "kind": "hypothesis",
+      "title": "An effective binary majority vote",
+      "text": "Equal valid ballots exhaust the electorate; more than half support the alternative. Free informed preferences, admissible options and implementation of the result are institutional assumptions."
+    },
+    {
+      "id": "H8",
+      "kind": "hypothesis",
+      "title": "Sustainable collective innovation",
+      "text": "A regime sustains innovation without concentrated private capital, including maintenance, renewal and necessary human work."
+    },
+    {
+      "id": "H9",
+      "kind": "hypothesis",
+      "title": "Every regime can be improved",
+      "text": "For every admissible regime there is another admissible regime with strictly higher Q. This is a separate scenario, not a claim about the present economy."
+    },
+    {
+      "id": "J3",
+      "kind": "principle",
+      "title": "Essential access whenever it is feasible",
+      "text": "A regime meeting the sufficiency criterion must be admissible and cover everyone’s essential needs whenever an admissible alternative can. Employment, wealth and cognitive performance are not eligibility conditions for this universal requirement."
+    },
+    {
+      "id": "D1",
+      "kind": "definition",
+      "title": "Sufficiency justice and maximin justice",
+      "text": "SufficiencyJust requires admissibility and universal needs coverage whenever a sufficient admissible alternative exists. Just retains the earlier, stronger maximin definition. These are two explicit criteria, not interchangeable meanings of justice."
+    },
+    {
+      "id": "D2",
+      "kind": "definition",
+      "title": "Net production and necessary human work",
+      "text": "Net output is A + pL: automated net output A, positive human productivity p and total remaining human hours L. Necessary work is zero if A covers needs B, otherwise (B − A)/p. Upkeep, energy, renewal and investment are accounted for before net output is measured."
+    },
+    {
+      "id": "D3",
+      "kind": "definition",
+      "title": "Contribution and ownership are distinct",
+      "text": "The same measured individual contribution receives the same labor remuneration through a function pay. Private access also includes the owned share of capital income. The contribution index is a modeling choice, not a measure of human worth."
+    },
+    {
+      "id": "D4",
+      "kind": "definition",
+      "title": "Security independent of employment and wealth",
+      "text": "Independent security means that every person’s needs remain covered at every nonnegative amount of work and private capital. Access is modeled as a common entitlement plus a supplementary amount."
+    },
+    {
+      "id": "D5",
+      "kind": "definition",
+      "title": "Power to cause essential deprivation",
+      "text": "A deprivation veto is the ability to make someone fall below essential needs by a unilateral withdrawal. It is a precise form of economic dependence, narrower than all forms of domination."
+    },
+    {
+      "id": "D6",
+      "kind": "definition",
+      "title": "A bounded private productive technology",
+      "text": "The illustrative private technology produces M·K/(1 + K), with nonnegative capital K and capacity bound M. Common output is measured on the same net resource scale. This saturation model allows arbitrarily large finite capital."
+    },
+    {
+      "id": "D7",
+      "kind": "definition",
+      "title": "Technical solutions and collective priorities",
+      "text": "A project is a complete alternative production, research or investment plan. It is selectable if a technical solution exists, it is materially feasible and it respects rights. Feasibility includes joint budgets and ecological constraints."
+    },
+    {
+      "id": "D8",
+      "kind": "definition",
+      "title": "Collective ownership and economic democracy",
+      "text": "Collective productive ownership combines common title, universal beneficial membership and no unilateral right to privatize. Economic democracy combines equal voting weights, universal contestation, protected personal initiatives, rights-respecting feasible choices and their effective implementation. DemocraticCommunism adds admissibility and universal essential provision to these institutional conditions."
+    },
+    {
+      "id": "H10",
+      "kind": "hypothesis",
+      "title": "More automated output, fixed needs and productivity",
+      "text": "Compare two states with the same essential output target and positive human productivity. Automated net output weakly increases. Remaining human work includes care, maintenance and other tasks within the model’s scope."
+    },
+    {
+      "id": "H11",
+      "kind": "hypothesis",
+      "title": "Automation covers the essential output target",
+      "text": "Automated net output alone reaches the essential output target. This strong scenario must count all necessary inputs and maintenance; aggregate output does not itself guarantee distribution."
+    },
+    {
+      "id": "H12",
+      "kind": "hypothesis",
+      "title": "Equal contribution, unequal ownership",
+      "text": "Two people have the same measured contribution and labor remuneration, but strictly different ownership shares; capital income is positive and redistribution is zero."
+    },
+    {
+      "id": "H13",
+      "kind": "hypothesis",
+      "title": "A sufficient common entitlement at every work and wealth level",
+      "text": "Each person receives a common entitlement covering their needs regardless of employment or wealth, and any supplementary access is nonnegative. Delivery and funding in real resources are required, not merely promised."
+    },
+    {
+      "id": "H14",
+      "kind": "hypothesis",
+      "title": "Common access survives private withdrawal",
+      "text": "After every unilateral private withdrawal considered, the sufficient common entitlement remains available and the remaining private access is nonnegative. Capture or destruction of the common institution is outside this hypothesis."
+    },
+    {
+      "id": "H15",
+      "kind": "hypothesis",
+      "title": "Common capacity reaches the private ceiling",
+      "text": "Private output follows the stated saturation technology with a nonnegative ceiling M, while sustainable common net output is at least M. This is a technological and institutional scenario, not a fact derived from AI alone."
+    },
+    {
+      "id": "H16",
+      "kind": "hypothesis",
+      "title": "Technical solutions exist for the considered plans",
+      "text": "Every alternative plan under consideration has an available technical solution. This local hypothesis does not claim that all scientific questions are solved or that resources are unlimited."
+    },
+    {
+      "id": "H17",
+      "kind": "hypothesis",
+      "title": "Effective democratic economic institutions",
+      "text": "The specified governance satisfies every condition of EconomicDemocracy. Votes have equal weight, contestation and protected initiatives are available, choices respect rights and feasibility, and selected plans are actually implemented."
+    },
+    {
+      "id": "H18",
+      "kind": "hypothesis",
+      "title": "Productive infrastructure belongs to the common",
+      "text": "The specified productive infrastructure has collective title, every person is a beneficiary, and no individual may privatize it unilaterally. This does not require common ownership of personal possessions."
+    },
+    {
+      "id": "H19",
+      "kind": "hypothesis",
+      "title": "A sufficient common provision is actually delivered",
+      "text": "The same candidate institution is feasible, respects equal liberties and democratic control, and delivers to everyone at least a common allocation covering their essential needs. The ownership and governance records describe this candidate."
+    }
+  ],
+  "results": [
+    {
+      "id": "needs-scale",
+      "leanName": "PhiloForge.AIJustice.universal_needs_iff_floor",
+      "requires": [],
+      "parents": [],
+      "title": "Reading the needs threshold",
+      "text": "All essential needs are covered exactly when Q is at least one. The minimum is witnessed in the model.",
+      "formula": "∀ i, cᵢ ≥ bᵢ  ⇔  Q ≥ 1",
+      "steps": [
+        "A witnessed minimum identifies one person at Q. Positive needs allow cancellation of their needs coefficient.",
+        "Conversely, Q ≥ 1 and the lower-bound property give cᵢ ≥ bᵢ for every person."
+      ],
+      "limit": "Exact rational model; needs, access and the minimum must have their stated meaning.",
+      "proof": {
+        "code": "theorem universal_needs_iff_floor {P R : Type} (m : Model P R) (r : R) :\n    UniversalNeeds m r ↔ 1 ≤ m.floor r := by\n  constructor\n  · intro h\n    obtain ⟨i, hi⟩ := m.floor_attained r\n    have hni := h i\n    have hm : 1 * m.needs i ≤ m.floor r * m.needs i := by grind\n    exact Rat.le_of_mul_le_mul_right hm (m.needs_pos i)\n  · intro h i\n    have hm := Rat.mul_le_mul_of_nonneg_right h (show 0 ≤ m.needs i by\n      have := m.needs_pos i; grind)\n    have hl := m.floor_lower r i\n    grind",
+        "line": 37,
+        "url": "https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/AIJustice.lean#L37"
+      }
+    },
+    {
+      "id": "admissibility",
+      "leanName": "PhiloForge.AIJustice.just_is_admissible",
+      "requires": [
+        "J1",
+        "J2"
+      ],
+      "parents": [],
+      "title": "Justice includes admissibility",
+      "text": "A just regime must be feasible and satisfy the stipulated liberty and democracy requirements.",
+      "formula": "Just(r) ⇒ Admissible(r)",
+      "steps": [
+        "Extract the admissibility component from the definition of justice."
+      ],
+      "limit": "A definitional consequence. Lean does not certify that a real institution is democratic.",
+      "proof": {
+        "code": "theorem just_is_admissible {P R : Type} (m : Model P R) (r : R)\n    (justice : Just m r) : Admissible m r := justice.1",
+        "line": 51,
+        "url": "https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/AIJustice.lean#L51"
+      }
+    },
+    {
+      "id": "needs-from-justice",
+      "leanName": "PhiloForge.AIJustice.needs_from_maximin",
+      "requires": [
+        "J1",
+        "J2",
+        "H1"
+      ],
+      "parents": [
+        "needs-scale",
+        "admissibility"
+      ],
+      "title": "Avoidable deprivation is excluded",
+      "text": "If a sufficient admissible alternative exists, every just regime covers everyone’s essential needs. A separate no-deprivation axiom is unnecessary.",
+      "formula": "Just(r) ∧ Admissible(s) ∧ Q(s) ≥ 1 ⇒ Q(r) ≥ 1",
+      "steps": [
+        "The sufficient alternative has Q(s) ≥ 1.",
+        "Maximin justice gives Q(r) ≥ Q(s), hence Q(r) ≥ 1."
+      ],
+      "limit": "The alternative must satisfy the same liberties and democratic requirements. The proof does not establish that it exists.",
+      "proof": {
+        "code": "theorem needs_from_maximin {P R : Type} (m : Model P R) (r s : R)\n    (justice : Just m r) (alternative : Admissible m s)\n    (sufficient : UniversalNeeds m s) : UniversalNeeds m r := by\n  have hs := (universal_needs_iff_floor m s).mp sufficient\n  have hr := justice.2 s alternative\n  apply (universal_needs_iff_floor m r).mpr\n  grind",
+        "line": 55,
+        "url": "https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/AIJustice.lean#L55"
+      }
+    },
+    {
+      "id": "unjust-exclusion",
+      "leanName": "PhiloForge.AIJustice.avoidable_deprivation_not_just",
+      "requires": [
+        "J1",
+        "J2",
+        "H1",
+        "H2"
+      ],
+      "parents": [
+        "needs-from-justice"
+      ],
+      "title": "Exclusion despite feasible sufficiency is unjust",
+      "text": "A regime with essential deprivation is not just if an admissible alternative covers everyone’s needs. This applies even if the deprived group is a minority.",
+      "formula": "Admissible(s) ∧ Q(s) ≥ 1 ∧ (∃ i, cᵢ(r) < bᵢ) ⇒ ¬ Just(r)",
+      "steps": [
+        "Assuming justice would imply universal needs coverage by the preceding theorem.",
+        "The deprived person contradicts that coverage."
+      ],
+      "limit": "Injustice is relative to the declared principles, not a theorem that every form of capitalism is impossible.",
+      "proof": {
+        "code": "theorem avoidable_deprivation_not_just {P R : Type} (m : Model P R) (r s : R)\n    (alternative : Admissible m s) (sufficient : UniversalNeeds m s)\n    (deprivation : ∃ i, m.access r i < m.needs i) : ¬ Just m r := by\n  intro justice\n  obtain ⟨i, hi⟩ := deprivation\n  have hn := needs_from_maximin m r s justice alternative sufficient i\n  grind",
+        "line": 63,
+        "url": "https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/AIJustice.lean#L63"
+      }
+    },
+    {
+      "id": "unique-justice",
+      "leanName": "PhiloForge.AIJustice.unique_best_is_unique_just",
+      "requires": [
+        "J1",
+        "J2",
+        "H3"
+      ],
+      "parents": [],
+      "title": "When one institution is uniquely just",
+      "text": "A strictly best admissible regime is just, and every just regime equals it. A collective regime qualifies only if its strict superiority is independently established.",
+      "formula": "Admissible(s) ∧ (∀ r ≠ s, Admissible(r) ⇒ Q(r) < Q(s)) ⇒ Just(s) ∧ (Just(r) ⇒ r = s)",
+      "steps": [
+        "Strict superiority implies that the candidate maximizes Q.",
+        "Another just regime would have Q at least as high, contradicting strict superiority."
+      ],
+      "limit": "No economic system is assumed to meet this demanding performance condition.",
+      "proof": {
+        "code": "theorem unique_best_is_unique_just {P R : Type} (m : Model P R) (best : R)\n    (admissible : Admissible m best)\n    (strict : ∀ r, Admissible m r → r ≠ best → m.floor r < m.floor best) :\n    Just m best ∧ ∀ r, Just m r → r = best := by\n  classical\n  constructor\n  · refine ⟨admissible, ?_⟩\n    intro r hr\n    by_cases same : r = best\n    · subst r; grind\n    · have := strict r hr same; grind\n  · intro r hr\n    apply Classical.byContradiction\n    intro different\n    have hlt := strict r hr.1 different\n    have hle := hr.2 best admissible\n    grind",
+        "line": 78,
+        "url": "https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/AIJustice.lean#L78"
+      }
+    },
+    {
+      "id": "no-maximum",
+      "leanName": "PhiloForge.AIJustice.no_maximum_no_just",
+      "requires": [
+        "J1",
+        "J2",
+        "H9"
+      ],
+      "parents": [],
+      "title": "A maximum need not exist",
+      "text": "If every admissible regime has a strictly better admissible alternative, no regime satisfies exact maximin justice.",
+      "formula": "(∀ r ∈ A, ∃ s ∈ A, Q(r) < Q(s)) ⇒ ¬ ∃ r, Just(r)",
+      "steps": [
+        "Assume a just regime and select its strictly better admissible alternative.",
+        "The improvement contradicts maximization."
+      ],
+      "limit": "This concerns exact optimization. It does not exclude approximate justice or finite comparisons.",
+      "proof": {
+        "code": "theorem no_maximum_no_just {P R : Type} (m : Model P R)\n    (improvement : ∀ r, Admissible m r →\n      ∃ s, Admissible m s ∧ m.floor r < m.floor s) :\n    ¬ ∃ r, Just m r := by\n  rintro ⟨r, hr⟩\n  obtain ⟨s, hs, better⟩ := improvement r hr.1\n  exact strictly_better_rules_out_justice m r s hs better hr",
+        "line": 96,
+        "url": "https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/AIJustice.lean#L96"
+      }
+    },
+    {
+      "id": "income-change",
+      "leanName": "PhiloForge.AIJustice.income_change_identity",
+      "requires": [],
+      "parents": [],
+      "title": "Separate labor and capital gains",
+      "text": "With fixed ownership and zero redistribution, the change in real access equals the change in labor income plus the owned share of the change in capital income.",
+      "formula": "Δcᵢ = Δℓᵢ + θᵢ ΔΠ  (τ = 0)",
+      "steps": [
+        "Expand the income formula at both dates and subtract."
+      ],
+      "limit": "An identity under fixed shares and zero redistribution, not an empirical wage forecast.",
+      "proof": {
+        "code": "theorem income_change_identity (l0 l1 share p0 p1 n : Rat) :\n    income l1 share p1 0 n - income l0 share p0 0 n =\n      (l1 - l0) + share * (p1 - p0) := by\n  unfold income\n  grind",
+        "line": 115,
+        "url": "https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/AIJustice.lean#L115"
+      }
+    },
+    {
+      "id": "loss-threshold",
+      "leanName": "PhiloForge.AIJustice.loss_threshold",
+      "requires": [
+        "H4"
+      ],
+      "parents": [
+        "income-change"
+      ],
+      "title": "The exact individual loss condition",
+      "text": "When capital income increases, a person loses real access exactly when their ownership share is below the threshold compensating their lost labor income.",
+      "formula": "Δcᵢ < 0  ⇔  θᵢ < (ℓᵢ,₀ − ℓᵢ,₁) / ΔΠ",
+      "steps": [
+        "Rearrange the income inequality.",
+        "Divide by the positive increase in capital income."
+      ],
+      "limit": "A majority loses only if this inequality holds for more than half the population. Concentration alone is insufficient.",
+      "proof": {
+        "code": "theorem loss_threshold (l0 l1 share p0 p1 n : Rat) (growth : 0 < p1 - p0) :\n    income l1 share p1 0 n < income l0 share p0 0 n ↔\n      share < (l0 - l1) / (p1 - p0) := by\n  rw [Rat.lt_div_iff growth]\n  unfold income\n  grind",
+        "line": 121,
+        "url": "https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/AIJustice.lean#L121"
+      }
+    },
+    {
+      "id": "resource-bound",
+      "leanName": "PhiloForge.AIJustice.maximin_resource_bound",
+      "requires": [
+        "H5"
+      ],
+      "parents": [],
+      "title": "The material bound on justice",
+      "text": "If everyone receives at least q times their needs and total access is at most Y, then q times total needs cannot exceed Y.",
+      "formula": "q × Σ bᵢ ≤ Y",
+      "steps": [
+        "Sum the individual lower bounds over the population.",
+        "Apply the aggregate resource constraint."
+      ],
+      "limit": "The list must enumerate the population once for the population interpretation; the algebra holds for any list.",
+      "proof": {
+        "code": "theorem maximin_resource_bound {P : Type} (people : List P) (needs access : P → Rat)\n    (q Y : Rat) (lower : ∀ i, i ∈ people → q * needs i ≤ access i)\n    (budget : total people access ≤ Y) : q * total people needs ≤ Y := by\n  have hsum := total_monotone people (fun i => q * needs i) access lower\n  have hlinear := total_linear people needs (fun _ => 0) q 0\n  simp only [Rat.zero_mul, Rat.add_zero] at hlinear\n  rw [hlinear] at hsum\n  grind",
+        "line": 158,
+        "url": "https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/AIJustice.lean#L158"
+      }
+    },
+    {
+      "id": "proportional-optimum",
+      "leanName": "PhiloForge.AIJustice.proportional_allocation_attains",
+      "requires": [
+        "H5"
+      ],
+      "parents": [
+        "resource-bound"
+      ],
+      "title": "An allocation attaining the bound",
+      "text": "Every feasible lower satisfaction level is at most Y/B. Allocating (Y/B) times each person’s needs spends exactly Y and achieves that common ratio.",
+      "formula": "Q* = Y / B ; cᵢ* = (Y / B)bᵢ ; B = Σ bᵢ > 0",
+      "steps": [
+        "The resource bound implies q ≤ Y/B because B is positive.",
+        "The proportional allocation sums to (Y/B)B = Y; each needs ratio is Y/B."
+      ],
+      "limit": "Requires divisible resources and fixed output. It does not prove that a real collective institution can implement this allocation.",
+      "proof": {
+        "code": "theorem proportional_allocation_attains {P : Type} (people : List P)\n    (needs access : P → Rat) (q Y : Rat)\n    (needsPositive : ∀ i, 0 < needs i)\n    (lower : ∀ i, i ∈ people → q * needs i ≤ access i)\n    (budget : total people access ≤ Y) (positive : 0 < total people needs) :\n    q ≤ Y / total people needs ∧\n    total people (fun i => (Y / total people needs) * needs i) = Y ∧\n    ∀ i, ((Y / total people needs) * needs i) / needs i = Y / total people needs := by\n  have bound := maximin_resource_bound people needs access q Y lower budget\n  have nz : total people needs ≠ 0 := by grind\n  have lin := total_linear people needs (fun _ => 0) (Y / total people needs) 0\n  simp only [Rat.zero_mul, Rat.add_zero] at lin\n  constructor\n  · apply Classical.byContradiction\n    intro h\n    have hlt : Y / total people needs < q := by grind\n    have := (Rat.div_lt_iff positive).mp hlt\n    grind\n  · constructor\n    · rw [lin]\n      grind\n    · intro i\n      have hi : needs i ≠ 0 := by have := needsPositive i; grind\n      grind",
+        "line": 167,
+        "url": "https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/AIJustice.lean#L167"
+      }
+    },
+    {
+      "id": "collective-threshold",
+      "leanName": "PhiloForge.AIJustice.collective_improvement_iff",
+      "requires": [
+        "H6"
+      ],
+      "parents": [],
+      "title": "When collective access improves on private access",
+      "text": "A nonowner is materially better off under equal collective allocation exactly when the collective/private output ratio exceeds the labor-and-redistribution share.",
+      "formula": "cᶜᵢ > cᴾᵢ  ⇔  Yᶜ / Yᴾ > λ + τ(1 − λ)",
+      "steps": [
+        "Insert zero ownership and equal labor income into the income formula.",
+        "Compare with Yᶜ/n and cancel the positive population and private output."
+      ],
+      "limit": "A per-person comparison, not Pareto superiority. Needs coverage additionally requires Yᶜ ≥ Σbᵢ; majority application requires a majority of nonowners.",
+      "proof": {
+        "code": "theorem collective_improvement_iff (privateOutput commonOutput laborShare tax n : Rat)\n    (population : 0 < n) (production : 0 < privateOutput) :\n    income (laborShare * privateOutput / n) 0\n      ((1 - laborShare) * privateOutput) tax n < commonOutput / n ↔\n    laborShare + tax * (1 - laborShare) < commonOutput / privateOutput := by\n  have hn : n ≠ 0 := by grind\n  have identity : income (laborShare * privateOutput / n) 0\n      ((1 - laborShare) * privateOutput) tax n =\n      ((laborShare + tax * (1 - laborShare)) * privateOutput) / n := by\n    unfold income\n    grind\n  rw [identity, Rat.div_lt_iff population]\n  have cancel : (commonOutput / n) * n = commonOutput := by grind\n  rw [cancel, Rat.lt_div_iff production]",
+        "line": 192,
+        "url": "https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/AIJustice.lean#L192"
+      }
+    },
+    {
+      "id": "majority-vote",
+      "leanName": "PhiloForge.AIJustice.majority_choice",
+      "requires": [
+        "H7"
+      ],
+      "parents": [],
+      "title": "A strict majority wins a binary vote",
+      "text": "If yes and no ballots sum to the electorate and yes exceeds half, yes exceeds no.",
+      "formula": "yes + no = n ∧ 2yes > n ⇒ yes > no",
+      "steps": [
+        "Substitute the total number of ballots and rearrange the integer inequality."
+      ],
+      "limit": "Lean checks the vote count, not informed preferences, actual democratic institutions or implementation. Material advantage does not force a political preference.",
+      "proof": {
+        "code": "theorem majority_choice (yes no n : Nat) (ballots : yes + no = n)\n    (majority : n < 2 * yes) : MajorityWins yes no := by\n  unfold MajorityWins\n  omega",
+        "line": 209,
+        "url": "https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/AIJustice.lean#L209"
+      }
+    },
+    {
+      "id": "innovation",
+      "leanName": "PhiloForge.AIJustice.collective_innovation_not_necessary",
+      "requires": [
+        "H8"
+      ],
+      "parents": [],
+      "title": "Private concentration need not be necessary",
+      "text": "A sustainable innovating regime without concentrated private capital refutes the claim that such concentration is necessary for sustainable innovation.",
+      "formula": "Innovation(C) ∧ ¬ Concentration(C) ⇒ ¬ ∀ r, Innovation(r) → Concentration(r)",
+      "steps": [
+        "Apply the proposed necessity claim to the collective counterexample.",
+        "Its absence of private concentration contradicts that claim."
+      ],
+      "limit": "A conditional logical result. The feasibility of that collective infrastructure remains an empirical and institutional question.",
+      "proof": {
+        "code": "theorem collective_innovation_not_necessary {R : Type}\n    (privateConcentration sustainableInnovation : R → Prop) (common : R)\n    (innovation : sustainableInnovation common) (collective : ¬ privateConcentration common) :\n    ¬ (∀ r, sustainableInnovation r → privateConcentration r) := by\n  intro necessary\n  exact collective (necessary common innovation)",
+        "line": 214,
+        "url": "https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/AIJustice.lean#L214"
+      }
+    },
+    {
+      "id": "model-witness",
+      "leanName": "PhiloForge.AIJustice.reduced_principles_have_model",
+      "requires": [],
+      "parents": [],
+      "title": "The reduced principles have a model",
+      "text": "A two-person, two-regime example satisfies the model: equal access is just and covers needs; the alternative deprives one person and is not just.",
+      "formula": "b = (1, 1) ; cᶜ = (1, 1) ; cᴾ = (0, 2)",
+      "steps": [
+        "Construct positive needs, nonnegative access and witnessed minima explicitly.",
+        "Check admissibility, maximin and essential coverage in the finite example."
+      ],
+      "limit": "Liberties and democracy are true by construction in this abstract witness. This is no historical or institutional validation.",
+      "proof": {
+        "code": "theorem reduced_principles_have_model :\n    Just exampleModel true ∧ UniversalNeeds exampleModel true ∧ ¬ Just exampleModel false := by\n  have good : Just exampleModel true := by\n    refine ⟨⟨True.intro, True.intro, True.intro⟩, ?_⟩\n    intro r _\n    cases r <;> decide +kernel\n  have needs : UniversalNeeds exampleModel true := by intro i; cases i <;> decide +kernel\n  refine ⟨good, needs, ?_⟩\n  apply avoidable_deprivation_not_just exampleModel false true good.1 needs\n  exact ⟨false, by decide +kernel⟩",
+        "line": 235,
+        "url": "https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/AIJustice.lean#L235"
+      }
+    },
+    {
+      "id": "majority-example",
+      "leanName": "PhiloForge.AIJustice.majority_loss_example",
+      "requires": [],
+      "parents": [],
+      "title": "Twice the output, 90 people worse off",
+      "text": "In the exact 100-person example, output increases from 100 to 200 while 90 people lose access and fall below the needs threshold of 0.75. Total essential needs are 75.",
+      "formula": "Y₀ = 100 ; Y₁ = 200 ; losers = 90 ; deprived = 90",
+      "steps": [
+        "Evaluate both allocations over all 100 individuals.",
+        "Sum resources and count the individuals who lose access or fall below 3/4."
+      ],
+      "limit": "A kernel-checked counterexample to automatic shared prosperity, not a prediction of the actual economy.",
+      "proof": {
+        "code": "theorem majority_loss_example :\n    total (List.range 100) before = 100 ∧\n    total (List.range 100) after = 200 ∧\n    ((List.range 100).filter (fun i => after i < before i)).length = 90 ∧\n    ((List.range 100).filter (fun i => after i < (3 / 4 : Rat))).length = 90 ∧\n    total (List.range 100) (fun _ => (3 / 4 : Rat)) = 75 := by\n  decide +kernel",
+        "line": 249,
+        "url": "https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/AIJustice.lean#L249"
+      }
+    },
+    {
+      "id": "redistribution-example",
+      "leanName": "PhiloForge.AIJustice.redistribution_repairs_example",
+      "requires": [],
+      "parents": [],
+      "title": "Redistribution can repair the example",
+      "text": "With output and ownership unchanged, redistributing 13/38 of capital income gives each nonowner exactly 0.75 in the automated example.",
+      "formula": "0.1 + (13/38) × 190/100 = 0.75",
+      "steps": [
+        "Evaluate the nonowner income formula with the specified tax and profit pool."
+      ],
+      "limit": "Shows that the exclusion result does not establish communism as the unique solution. Output responses to redistribution are outside this example.",
+      "proof": {
+        "code": "theorem redistribution_repairs_example :\n    income (1 / 10) 0 190 (13 / 38) 100 = (3 / 4 : Rat) := by\n  decide +kernel",
+        "line": 257,
+        "url": "https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/AIJustice.lean#L257"
+      }
+    },
+    {
+      "id": "maximin-sufficiency",
+      "leanName": "PhiloForge.AIJustice.maximin_implies_sufficiency",
+      "requires": [
+        "D1",
+        "J1",
+        "J2"
+      ],
+      "parents": [
+        "admissibility"
+      ],
+      "title": "Maximin implies the sufficiency commitment",
+      "text": "Every regime just under the earlier maximin criterion satisfies the sufficiency criterion. Existing maximin results remain valid while the foundational argument can use the weaker commitment.",
+      "formula": "Just(r) ⇒ SufficiencyJust(r)",
+      "steps": [
+        "Apply the earlier needs-coverage theorem to any sufficient admissible alternative."
+      ],
+      "limit": "An implication between definitions of justice, not a proof that either moral principle must be accepted.",
+      "proof": {
+        "code": "theorem maximin_implies_sufficiency {P R : Type} (m : Model P R) (r : R)\n    (justice : Just m r) : SufficiencyJust m r := by\n  refine ⟨justice.1, ?_⟩\n  rintro ⟨s, admissible, sufficient⟩\n  exact needs_from_maximin m r s justice admissible sufficient",
+        "line": 267,
+        "url": "https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/AIJustice.lean#L267"
+      }
+    },
+    {
+      "id": "sufficiency-exclusion",
+      "leanName": "PhiloForge.AIJustice.sufficient_justice_excludes_deprivation",
+      "requires": [
+        "D1",
+        "J1",
+        "J3",
+        "H1",
+        "H2"
+      ],
+      "parents": [],
+      "title": "Avoidable deprivation is excluded without maximin",
+      "text": "Under the sufficiency commitment, a regime depriving someone of essential needs is unjust whenever an admissible alternative covers everyone’s needs. No maximization beyond that threshold is required.",
+      "formula": "Admissible(s) ∧ Needs(s) ∧ ¬Needs(r) ⇒ ¬SufficiencyJust(r)",
+      "steps": [
+        "The sufficient alternative activates the universal needs requirement.",
+        "The person deprived in r contradicts that requirement."
+      ],
+      "limit": "This conclusion concerns the stated sufficiency criterion; it does not select a unique ownership system.",
+      "proof": {
+        "code": "theorem sufficient_justice_excludes_deprivation {P R : Type} (m : Model P R) (r s : R)\n    (alternative : Admissible m s) (sufficient : UniversalNeeds m s)\n    (deprivation : ∃ i, m.access r i < m.needs i) : ¬ SufficiencyJust m r := by\n  intro justice\n  have covered := justice.2 ⟨s, alternative, sufficient⟩\n  obtain ⟨i, hi⟩ := deprivation\n  have := covered i\n  grind",
+        "line": 273,
+        "url": "https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/AIJustice.lean#L273"
+      }
+    },
+    {
+      "id": "sufficiency-not-maximin",
+      "leanName": "PhiloForge.AIJustice.sufficiency_does_not_imply_maximin",
+      "requires": [
+        "D1"
+      ],
+      "parents": [],
+      "title": "Covering needs does not impose maximin",
+      "text": "In a two-regime witness, an admissible allocation of one unit per person covers all needs, while another delivers two. The first satisfies sufficiency but fails maximin.",
+      "formula": "∃ r, SufficiencyJust(r) ∧ ¬Just(r)",
+      "steps": [
+        "Both people need one unit and receive one in the first regime.",
+        "The alternative has a strictly higher minimum, so the first is not maximin."
+      ],
+      "limit": "A logical separation of two normative criteria, not a recommendation to stop improving life once essential needs are met.",
+      "proof": {
+        "code": "theorem sufficiency_does_not_imply_maximin :\n    SufficiencyJust sufficientButNotMaximal false ∧ ¬ Just sufficientButNotMaximal false := by\n  constructor\n  · exact ⟨⟨True.intro, True.intro, True.intro⟩, fun _ i => by cases i <;> decide +kernel⟩\n  · intro justice\n    have h := justice.2 true ⟨True.intro, True.intro, True.intro⟩\n    have bad : ¬ sufficientButNotMaximal.floor true ≤ sufficientButNotMaximal.floor false := by\n      decide +kernel\n    exact bad h",
+        "line": 294,
+        "url": "https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/AIJustice.lean#L294"
+      }
+    },
+    {
+      "id": "necessary-work",
+      "leanName": "PhiloForge.AIJustice.labor_requirement_characterization",
+      "requires": [
+        "D2",
+        "H10"
+      ],
+      "parents": [],
+      "title": "The exact amount of necessary work",
+      "text": "In the linear net-production model, nonnegative human work covers the output target exactly when it reaches the stated necessary-work level.",
+      "formula": "B ≤ A + pL ⇔ L ≥ L*(B,A,p)",
+      "steps": [
+        "When automated output covers the target, zero work is enough.",
+        "Otherwise, divide the remaining output requirement by positive human productivity."
+      ],
+      "limit": "Fixed resource composition and linear human productivity. Distribution, quality, ecological constraints and unpaid work must be accounted for in the model’s inputs.",
+      "proof": {
+        "code": "theorem labor_requirement_characterization (needs automated productivity hours : Rat)\n    (positive : 0 < productivity) (nonnegative : 0 ≤ hours) :\n    needs ≤ netOutput automated productivity hours ↔\n      requiredLabor needs automated productivity ≤ hours := by\n  unfold requiredLabor\n  split\n  · rename_i sufficient\n    have product := Rat.mul_nonneg (show 0 ≤ productivity by grind) nonnegative\n    unfold netOutput\n    grind\n  · rw [division_le_iff (needs - automated) productivity hours positive]\n    unfold netOutput\n    grind",
+        "line": 330,
+        "url": "https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/AIJustice.lean#L330"
+      }
+    },
+    {
+      "id": "less-necessary-work",
+      "leanName": "PhiloForge.AIJustice.automation_reduces_required_labor",
+      "requires": [
+        "D2",
+        "H10"
+      ],
+      "parents": [
+        "necessary-work"
+      ],
+      "title": "Automation can reduce necessary work",
+      "text": "At fixed needs and human productivity, increasing automated net output cannot increase necessary human hours. Releasing that time to people remains an institutional choice.",
+      "formula": "A₁ ≥ A₀ ⇒ L*(B,A₁,p) ≤ L*(B,A₀,p)",
+      "steps": [
+        "The old necessary-work level still meets the target after automated output increases.",
+        "The new minimum can therefore be no larger than the old one."
+      ],
+      "limit": "A weak decrease, not guaranteed elimination of work or an observed reduction in working hours.",
+      "proof": {
+        "code": "theorem automation_reduces_required_labor (needs before after productivity : Rat)\n    (positive : 0 < productivity) (growth : before ≤ after) :\n    requiredLabor needs after productivity ≤ requiredLabor needs before productivity := by\n  have nonneg := required_labor_nonnegative needs before productivity positive\n  have initial := (labor_requirement_characterization needs before productivity\n    (requiredLabor needs before productivity) positive nonneg).mpr (Rat.le_refl)\n  have improved : needs ≤ netOutput after productivity (requiredLabor needs before productivity) := by\n    unfold netOutput at *\n    grind\n  exact (labor_requirement_characterization needs after productivity\n    (requiredLabor needs before productivity) positive nonneg).mp improved",
+        "line": 344,
+        "url": "https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/AIJustice.lean#L344"
+      }
+    },
+    {
+      "id": "no-necessary-work",
+      "leanName": "PhiloForge.AIJustice.sufficient_automation_needs_no_labor",
+      "requires": [
+        "D2",
+        "H11"
+      ],
+      "parents": [],
+      "title": "When the essential target needs no human work",
+      "text": "If automated net output alone covers the essential output target, the necessary-work function is zero.",
+      "formula": "A ≥ B ⇒ L*(B,A,p) = 0",
+      "steps": [
+        "Use the sufficient-output branch of the necessary-work definition."
+      ],
+      "limit": "A conditional production result. It neither predicts total automation nor guarantees that the output reaches each person.",
+      "proof": {
+        "code": "theorem sufficient_automation_needs_no_labor (needs automated productivity : Rat)\n    (sufficient : needs ≤ automated) : requiredLabor needs automated productivity = 0 := by\n  simp [requiredLabor, sufficient]",
+        "line": 356,
+        "url": "https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/AIJustice.lean#L356"
+      }
+    },
+    {
+      "id": "contribution-ownership",
+      "leanName": "PhiloForge.AIJustice.equal_contribution_ownership_gap",
+      "requires": [
+        "D3",
+        "H12"
+      ],
+      "parents": [],
+      "title": "An income gap can persist at equal contribution",
+      "text": "With equal measured contribution and labor remuneration, the person holding more capital receives more when capital income is positive and redistribution is zero. The gap therefore need not come from a difference in the modeled contribution.",
+      "formula": "contrib₁ = contrib₂ ∧ θ₁ < θ₂ ∧ Π > 0 ⇒ income₁ < income₂",
+      "steps": [
+        "Equal contribution gives the same labor remuneration through pay.",
+        "Multiplication by positive capital income preserves the strict ownership difference."
+      ],
+      "limit": "The proof does not measure actual merit or refute every possible justification of property. Historical contributions and risk must be modeled separately if invoked.",
+      "proof": {
+        "code": "theorem equal_contribution_ownership_gap (pay : Rat → Rat)\n    (contribution lowShare highShare profits population : Rat)\n    (positive : 0 < profits) (unequal : lowShare < highShare) :\n    income (pay contribution) lowShare profits 0 population <\n      income (pay contribution) highShare profits 0 population := by\n  have := Rat.mul_lt_mul_of_pos_right unequal positive\n  unfold income\n  grind",
+        "line": 362,
+        "url": "https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/AIJustice.lean#L362"
+      }
+    },
+    {
+      "id": "independent-security",
+      "leanName": "PhiloForge.AIJustice.common_entitlement_secures_independence",
+      "requires": [
+        "D4",
+        "H13"
+      ],
+      "parents": [],
+      "title": "A common entitlement secures independent access",
+      "text": "A sufficient common entitlement with nonnegative supplements covers everyone’s needs at every nonnegative work and wealth level.",
+      "formula": "gᵢ ≥ bᵢ ∧ sᵢ(L,K) ≥ 0 ⇒ gᵢ + sᵢ(L,K) ≥ bᵢ",
+      "steps": [
+        "The common entitlement already reaches each person’s needs.",
+        "A nonnegative supplement cannot remove that guarantee."
+      ],
+      "limit": "Actual universal delivery and its sustainable material basis are hypotheses. A legal promise alone does not satisfy them.",
+      "proof": {
+        "code": "theorem common_entitlement_secures_independence {P : Type} (needs common : P → Rat)\n    (supplement : P → Rat → Rat → Rat)\n    (guarantee : ∀ i, needs i ≤ common i)\n    (nonnegative : ∀ i hours capital, 0 ≤ hours → 0 ≤ capital → 0 ≤ supplement i hours capital) :\n    IndependentSecurity needs (fun i hours capital => common i + supplement i hours capital) := by\n  intro i hours capital hoursNonneg capitalNonneg\n  have := guarantee i\n  have := nonnegative i hours capital hoursNonneg capitalNonneg\n  grind",
+        "line": 375,
+        "url": "https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/AIJustice.lean#L375"
+      }
+    },
+    {
+      "id": "access-without-employment",
+      "leanName": "PhiloForge.AIJustice.security_without_employment_or_wealth",
+      "requires": [
+        "D4",
+        "H13"
+      ],
+      "parents": [
+        "independent-security"
+      ],
+      "title": "Essential access without employment or private wealth",
+      "text": "The independence guarantee includes a person supplying zero work and holding zero private capital. Neither employment nor private accumulation is necessary for their essential security in this model.",
+      "formula": "IndependentSecurity ⇒ ∀ i, accessᵢ(0,0) ≥ bᵢ",
+      "steps": [
+        "Apply the universal independence guarantee at zero work and zero capital."
+      ],
+      "limit": "This does not imply that society as a whole requires no human work. Collective provision may still depend on work supplied elsewhere.",
+      "proof": {
+        "code": "theorem security_without_employment_or_wealth {P : Type} (needs : P → Rat)\n    (access : P → Rat → Rat → Rat) (security : IndependentSecurity needs access) :\n    ∀ i, needs i ≤ access i 0 0 := by\n  intro i\n  exact security i 0 0 (Rat.le_refl) (Rat.le_refl)",
+        "line": 385,
+        "url": "https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/AIJustice.lean#L385"
+      }
+    },
+    {
+      "id": "deprivation-veto",
+      "leanName": "PhiloForge.AIJustice.protected_common_access_blocks_veto",
+      "requires": [
+        "D5",
+        "H14"
+      ],
+      "parents": [],
+      "title": "Protected common access limits a form of domination",
+      "text": "A private actor cannot cause essential deprivation by withdrawing the private component if the sufficient common entitlement survives every such withdrawal.",
+      "formula": "g ≥ b ∧ ∀ w, r(w) ≥ 0 ⇒ ¬∃ w, g + r(w) < b",
+      "steps": [
+        "After withdrawal, the protected common entitlement still covers needs.",
+        "The remaining nonnegative access cannot push total access below that threshold."
+      ],
+      "limit": "Only deprivation through the specified withdrawals is excluded. Political capture, violence, prestige and other forms of domination remain outside this result.",
+      "proof": {
+        "code": "theorem protected_common_access_blocks_veto {W : Type} (needs common : Rat)\n    (remainder : W → Rat) (guarantee : needs ≤ common)\n    (nonnegative : ∀ withdrawal, 0 ≤ remainder withdrawal) :\n    ¬ DeprivationVeto needs (fun withdrawal => common + remainder withdrawal) := by\n  rintro ⟨withdrawal, deprived⟩\n  have := nonnegative withdrawal\n  grind",
+        "line": 396,
+        "url": "https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/AIJustice.lean#L396"
+      }
+    },
+    {
+      "id": "common-capacity",
+      "leanName": "PhiloForge.AIJustice.common_capacity_dominates_accumulation",
+      "requires": [
+        "D6",
+        "H15"
+      ],
+      "parents": [],
+      "title": "A common capacity that private accumulation cannot exceed",
+      "text": "In the stated saturation scenario, any nonnegative finite private capital produces at most M. A common infrastructure producing at least M therefore cannot be surpassed by saving and investing more within that private technology.",
+      "formula": "Yᶜ ≥ M ≥ M·K/(1 + K), ∀ K ≥ 0",
+      "steps": [
+        "Since K ≤ 1 + K and the denominator is positive, private output is bounded by M.",
+        "The common output reaches that bound, so transitivity gives the comparison for every K."
+      ],
+      "limit": "An existence scenario under a strong technological assumption. It does not establish real-world saturation, superior quality, equal access, or the disappearance of all private advantages.",
+      "proof": {
+        "code": "theorem common_capacity_dominates_accumulation (cap common : Rat)\n    (capNonneg : 0 ≤ cap) (commonCapacity : cap ≤ common) :\n    ∀ capital, 0 ≤ capital → saturatedPrivateOutput cap capital ≤ common := by\n  intro capital nonnegative\n  have := saturated_private_output_bounded cap capital capNonneg nonnegative\n  grind",
+        "line": 414,
+        "url": "https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/AIJustice.lean#L414"
+      }
+    },
+    {
+      "id": "priorities-after-solutions",
+      "leanName": "PhiloForge.AIJustice.abundant_solutions_leave_material_and_rights_choices",
+      "requires": [
+        "D7",
+        "H16"
+      ],
+      "parents": [],
+      "title": "Available solutions leave collective choices to make",
+      "text": "When every considered plan has a technical solution, eligibility still depends on material feasibility and rights. Technical availability alone does not specify which eligible plan should be pursued.",
+      "formula": "(∀ x, Solution(x)) ⇒ (Selectable(x) ↔ Material(x) ∧ Rights(x))",
+      "steps": [
+        "Substitute the available technical solution into the selection criteria.",
+        "The material and rights requirements remain in both directions of the equivalence."
+      ],
+      "limit": "The theorem simplifies eligibility; it does not prove that several eligible plans exist, rank them, or resolve every future scientific question.",
+      "proof": {
+        "code": "theorem abundant_solutions_leave_material_and_rights_choices {X : Type}\n    (solution material rights : X → Prop) (available : ∀ x, solution x) :\n    ∀ x, Selectable solution material rights x ↔ material x ∧ rights x := by\n  intro x\n  exact ⟨fun h => h.2, fun h => ⟨available x, h⟩⟩",
+        "line": 426,
+        "url": "https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/AIJustice.lean#L426"
+      }
+    },
+    {
+      "id": "democratic-guarantees",
+      "leanName": "PhiloForge.AIJustice.democratic_control_protects_contestation_and_initiative",
+      "requires": [
+        "D8",
+        "J1",
+        "H17"
+      ],
+      "parents": [],
+      "title": "Equal voice, contestation and protected initiatives",
+      "text": "The specified economic democracy gives each person the same voting weight, a right to contest and permission to pursue protected initiatives, including when they are in a minority.",
+      "formula": "EconomicDemocracy ⇒ EqualVoice ∧ Contestation ∧ ProtectedInitiatives",
+      "steps": [
+        "Extract universal contestation and protected initiatives from the institutional requirements.",
+        "Every voting weight equals one, so any two people have equal weights."
+      ],
+      "limit": "These guarantees are explicitly required of the institution. The theorem does not establish their actual enforcement, public funding of every initiative or the absence of informal influence.",
+      "proof": {
+        "code": "theorem democratic_control_protects_contestation_and_initiative {P X : Type}\n    (g : EconomicGovernance P X) (democracy : EconomicDemocracy g) :\n    (∀ i, g.canContest i) ∧\n    (∀ i x, g.protectedInitiative x → g.mayPursue i x) ∧\n    (∀ i j, g.voteWeight i = g.voteWeight j) := by\n  refine ⟨democracy.2.1, democracy.2.2.1, ?_⟩\n  intro i j\n  rw [democracy.1 i, democracy.1 j]",
+        "line": 463,
+        "url": "https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/AIJustice.lean#L463"
+      }
+    },
+    {
+      "id": "rights-before-majority",
+      "leanName": "PhiloForge.AIJustice.implemented_economic_choices_respect_rights",
+      "requires": [
+        "D8",
+        "J1",
+        "H17"
+      ],
+      "parents": [
+        "democratic-guarantees"
+      ],
+      "title": "Implemented choices remain subject to rights",
+      "text": "Under the stated democratic requirements, every implemented economic plan is feasible and respects rights. A majority cannot make a rights-violating plan admissible merely by selecting it.",
+      "formula": "Implemented(x) ⇒ Feasible(x) ∧ Rights(x)",
+      "steps": [
+        "Effective implementation identifies the implemented plan with a collectively selected plan.",
+        "The selection requirements impose feasibility and respect for rights."
+      ],
+      "limit": "A conditional institutional guarantee. The majority-count theorem alone does not provide it; rights and contestation need their own effective institutions.",
+      "proof": {
+        "code": "theorem implemented_economic_choices_respect_rights {P X : Type}\n    (g : EconomicGovernance P X) (democracy : EconomicDemocracy g) :\n    ∀ x, g.implemented x → g.feasible x ∧ g.respectsRights x := by\n  intro x implemented\n  exact democracy.2.2.2.1 x ((democracy.2.2.2.2 x).mp implemented)",
+        "line": 472,
+        "url": "https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/AIJustice.lean#L472"
+      }
+    },
+    {
+      "id": "democratic-communism",
+      "leanName": "PhiloForge.AIJustice.common_provision_realizes_democratic_communism",
+      "requires": [
+        "D1",
+        "D4",
+        "D8",
+        "J1",
+        "J3",
+        "H17",
+        "H18",
+        "H19"
+      ],
+      "parents": [
+        "democratic-guarantees"
+      ],
+      "title": "Conditions for a democratic communist institution",
+      "text": "Collective productive ownership, effective economic democracy and an admissible institution delivering sufficient common resources jointly meet the defined communist ideal and the sufficiency criterion of justice.",
+      "formula": "CollectiveOwnership ∧ EconomicDemocracy ∧ Admissible ∧ DeliveredNeeds ⇒ DemocraticCommunism ∧ SufficiencyJust",
+      "steps": [
+        "Actual access is at least the common allocation, which is at least each person’s needs.",
+        "Combine universal provision with collective title and democratic guarantees.",
+        "Universal needs coverage also satisfies the conditional sufficiency obligation."
+      ],
+      "limit": "A sufficient institutional specification, not proof of historical feasibility, unique superiority or a transition strategy. Personal property is not identified with productive infrastructure.",
+      "proof": {
+        "code": "theorem common_provision_realizes_democratic_communism {P R X : Type}\n    (m : Model P R) (r : R) (c : CommonInfrastructure P) (g : EconomicGovernance P X)\n    (ownership : CollectiveOwnership c) (democracy : EconomicDemocracy g)\n    (admissible : Admissible m r) (common : P → Rat)\n    (sufficient : ∀ i, m.needs i ≤ common i)\n    (delivered : ∀ i, common i ≤ m.access r i) :\n    DemocraticCommunism m r c g ∧ SufficiencyJust m r := by\n  have needs : UniversalNeeds m r := by\n    intro i\n    have := sufficient i\n    have := delivered i\n    grind\n  exact ⟨⟨ownership, democracy, admissible, needs⟩, ⟨admissible, fun _ => needs⟩⟩",
+        "line": 478,
+        "url": "https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/AIJustice.lean#L478"
+      }
+    },
+    {
+      "id": "communist-model",
+      "leanName": "PhiloForge.AIJustice.democratic_common_institution_has_model",
+      "requires": [
+        "D8"
+      ],
+      "parents": [],
+      "title": "The institutional requirements have a common model",
+      "text": "A finite example with two people satisfies collective title, equal voice, contestation, protected initiatives, implementation and universal needs coverage together.",
+      "formula": "∃ institution, DemocraticCommunism(institution)",
+      "steps": [
+        "Every person benefits from the common infrastructure and nobody can privatize it alone.",
+        "The witness stipulates equal voices and the required freedoms, and supplies one unit to each person who needs one."
+      ],
+      "limit": "Shows compatibility of these formal requirements in one abstract model. It establishes no empirical fact about a real political regime or technological system.",
+      "proof": {
+        "code": "theorem democratic_common_institution_has_model :\n    DemocraticCommunism exampleModel true commonWitness governanceWitness := by\n  refine ⟨?_, ?_, ?_, ?_⟩\n  · exact ⟨True.intro, fun _ => True.intro, fun _ h => h⟩\n  · exact ⟨fun _ => rfl, fun _ => True.intro, fun _ _ _ => True.intro,\n      fun _ _ => ⟨True.intro, True.intro⟩, fun _ => Iff.rfl⟩\n  · exact ⟨True.intro, True.intro, True.intro⟩\n  · intro i\n    cases i <;> decide +kernel",
+        "line": 509,
+        "url": "https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/AIJustice.lean#L509"
+      }
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "incompatible-optima",
+      "leanName": "PhiloForge.AIJustice.strict_best_conflicts_with_improvement",
+      "requires": [
+        "H3",
+        "H9"
+      ],
+      "parents": [],
+      "title": "A best regime cannot always be improved",
+      "text": "H3 supplies a strictly best admissible regime. H9 supplies a strictly better admissible alternative to that same regime. These premises cannot hold together in one model.",
+      "formula": "H3 ∧ H9 ⇒ False",
+      "steps": [
+        "Strict superiority makes the candidate a maximin regime.",
+        "Unlimited strict improvement excludes every maximin regime."
+      ],
+      "limit": "Deselect H3 or H9 to continue exploring a compatible set of premises. This check detects this known conflict; it is not a general consistency solver.",
+      "proof": {
+        "code": "theorem strict_best_conflicts_with_improvement {P R : Type} (m : Model P R) (best : R)\n    (admissible : Admissible m best)\n    (strict : ∀ r, Admissible m r → r ≠ best → m.floor r < m.floor best)\n    (improvement : ∀ r, Admissible m r →\n      ∃ s, Admissible m s ∧ m.floor r < m.floor s) : False := by\n  have bestJust := (unique_best_is_unique_just m best admissible strict).1\n  exact no_maximum_no_just m improvement ⟨best, bestJust⟩",
+        "line": 104,
+        "url": "https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/AIJustice.lean#L104"
+      }
+    }
+  ],
+  "foundation": [
+    {
+      "id": "contribution",
+      "title": "Contribution, merit and property",
+      "text": "I consider that artificial intelligence requires us to re-examine work, ownership and the distribution of wealth. If a growing share of production and innovation can be automated, differences in living conditions become harder to justify by differences in individual skill. Income may increasingly reflect ownership of productive infrastructure. I therefore distinguish productive capacity, personal contribution and the rights attached to property, rather than treating income as a direct measure of merit."
+    },
+    {
+      "id": "work",
+      "title": "A decent life independent of employment",
+      "text": "I question the requirement to work in order to live decently. When collective productive capacity can cover essential needs with less human labor, I defend an unconditional right to that essential provision. Productivity gains should also allow a reduction in necessary work and a general improvement in living conditions. Releasing time, sharing remaining tasks and distributing output are institutional choices: producing more does not by itself ensure that everyone benefits."
+    },
+    {
+      "id": "innovation",
+      "title": "From finding solutions to choosing priorities",
+      "text": "If automated innovation becomes a common infrastructure, a growing share of our choices could concern which technically available projects to pursue. The material resources, ecological constraints and purposes of those projects would still matter. I would then find it harder to justify concentrated private wealth as a necessary condition of scientific and technical progress. A sustainable collective capacity to innovate would make that justification open to challenge."
+    },
+    {
+      "id": "common",
+      "title": "A productive common and material independence",
+      "text": "I envisage common productive infrastructure sufficiently capable that saving and investing privately would no longer provide a decisive productive advantage. If everyone can access quality goods and services, personal accumulation ceases to be necessary for essential security. A protected common provision could also weaken the power to impose deprivation by withholding employment or privately controlled resources. This ambition concerns both production and effective access to its benefits."
+    },
+    {
+      "id": "democracy",
+      "title": "Economic democracy and its guarantees",
+      "text": "I defend extending democracy to the major choices of production, research and investment. Collective priorities should be decided through equal political standing and effective control of institutions, rather than mainly by ownership of capital. This requires a right to contest, protection of individual liberties and space for minority initiatives. Majority decisions must remain subject to these guarantees, and common ownership must come with actual accountability and implementation."
+    },
+    {
+      "id": "communism",
+      "title": "The communist ideal I defend",
+      "text": "This is the sense in which I find the communist ideal relevant: collective ownership of productive infrastructure whose benefits serve everyone’s needs, under effective democratic control and with individual freedoms protected. I distinguish this institutional ideal from a redistribution formula alone. AI could strengthen its material conditions by enabling production and innovation with less human labor, provided the common institution can maintain and renew its productive capacity."
+    },
+    {
+      "id": "intelligence",
+      "title": "Reconsidering the human intellectual starting point",
+      "text": "This possibility is difficult to conceive because humanity built its institutions in a world where it was the most accomplished form of intelligence it knew. Knowledge, invention and social organization relied on human capacities. I envisage a change in those conditions if artificial systems take on a large share of these functions. To assess the collective ideal in that setting, I do not treat the constraints that shaped earlier societies as immutable."
+    },
+    {
+      "id": "viability",
+      "title": "A conditional possibility with explicit commitments",
+      "text": "I maintain that AI could make a collective economic organization more viable if intellectual gains become sustainable material capacities accessible to everyone, accompanied by freedom and genuine democratic control. My minimum commitment is universal essential provision whenever an admissible institution can achieve it. Maximizing the situation of the least advantaged is an optional stronger interpretation. The formal results below specify what follows from these choices and from explicit assumptions about technology, resources and institutions."
+    }
+  ],
+  "coverage": [
+    {
+      "section": "contribution",
+      "title": "Equal contribution and unequal income",
+      "status": "Conditional model",
+      "text": "The ownership gap is proved at equal modeled contribution. Moral merit itself is not measured.",
+      "results": [
+        "contribution-ownership"
+      ]
+    },
+    {
+      "section": "work",
+      "title": "Work, time and essential security",
+      "status": "Conditional model",
+      "text": "Necessary work decreases in the production model; a protected common entitlement covers needs even at zero work and wealth. Actual working-time policy remains a collective decision.",
+      "results": [
+        "less-necessary-work",
+        "no-necessary-work",
+        "access-without-employment"
+      ]
+    },
+    {
+      "section": "work",
+      "title": "Sharing automation gains with the majority",
+      "status": "Conditional model",
+      "text": "The existing 100-person witness shows that output can double while 90 people lose access. The comparative threshold states when collective allocation improves a nonowner’s position; majority support needs additional preference and voting assumptions.",
+      "results": [
+        "majority-example",
+        "collective-threshold",
+        "majority-vote"
+      ]
+    },
+    {
+      "section": "innovation",
+      "title": "Innovation and the choice of priorities",
+      "status": "Conditional model",
+      "text": "Sustainable collective innovation challenges the necessity of private concentration. Available solutions leave material and rights criteria to satisfy.",
+      "results": [
+        "innovation",
+        "priorities-after-solutions"
+      ]
+    },
+    {
+      "section": "common",
+      "title": "A common capacity beyond private accumulation",
+      "status": "Illustrative scenario",
+      "text": "A saturating private technology has a bound that common output can reach. Its applicability, resource quality and sustainable delivery must be established separately.",
+      "results": [
+        "common-capacity"
+      ]
+    },
+    {
+      "section": "common",
+      "title": "Security and economic domination",
+      "status": "Scoped guarantee",
+      "text": "Protected common access blocks deprivation through the modeled private withdrawals. The result covers that particular power, not every form of domination.",
+      "results": [
+        "independent-security",
+        "deprivation-veto"
+      ]
+    },
+    {
+      "section": "democracy",
+      "title": "Democratic control, rights and minorities",
+      "status": "Institutional specification",
+      "text": "Equal voices, contestation, protected initiatives and rights-constrained implementation are explicit requirements. Enforcement and resistance to capture remain institutional questions.",
+      "results": [
+        "democratic-guarantees",
+        "rights-before-majority"
+      ]
+    },
+    {
+      "section": "communism",
+      "title": "Collective ownership and communist institutions",
+      "status": "Institutional specification",
+      "text": "Collective productive ownership is defined independently of redistribution. A conditional assembly theorem and an abstract witness show how it can coexist with rights and universal provision.",
+      "results": [
+        "democratic-communism",
+        "communist-model"
+      ]
+    },
+    {
+      "section": "intelligence",
+      "title": "The change in humanity’s intellectual position",
+      "status": "Philosophical framing",
+      "text": "This motivates reopening institutional possibilities. It is stated in the founding text; it is not presented as a Lean theorem or a prediction of AI capabilities.",
+      "results": []
+    },
+    {
+      "section": "viability",
+      "title": "Universal needs and optional maximin",
+      "status": "Normative choice and logical relation",
+      "text": "Sufficiency excludes avoidable deprivation. Maximin implies this commitment, while a counterexample proves that sufficiency does not require maximin.",
+      "results": [
+        "sufficiency-exclusion",
+        "maximin-sufficiency",
+        "sufficiency-not-maximin"
+      ]
+    }
+  ]
+}

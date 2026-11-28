@@ -19,7 +19,7 @@ for(const r of review.items.filter(r=>['attribute-inclusion','E1-P9','E1-P10'].i
 assert.equal(review.items.length,results.length);
 for(const item of corpus.items.filter(i=>i.status==='lean-checked'))assert.ok(review.items.some(r=>r.id===item.id));
 for(const entry of entries)assert.ok(sources.passages[entry.id]);
-const source=fs.readFileSync('website/dist/assets/ethics.js','utf8');
+const source=fs.readFileSync('website/archive/pre-cv-2026-11-28/dist/assets/ethics.js','utf8');
 assert.ok(source.includes('proof.href=record.proofUrl'));
 assert.ok(!source.includes("proof.href='https://github.com/dufeteller/philoforge/blob/main/logic/PhiloForge/Spinoza.lean'"));
 console.log('Exact dossier coverage, explicit review status, proof destinations and optional French dossiers checked.');

@@ -21,7 +21,7 @@ class Text(HTMLParser):
                 self.anchors.add(value)
 
 raw = Path(sys.argv[1]).read_bytes()
-registry = json.loads((Path(__file__).resolve().parents[1] / 'website/dist/data/spinoza-sources.json').read_text())
+registry = json.loads((Path(__file__).resolve().parents[1] / 'website/archive/pre-cv-2026-11-28/dist/data/spinoza-sources.json').read_text())
 assert hashlib.sha256(raw).hexdigest() == registry['edition']['sha256'], 'Different source version: review before updating excerpts.'
 parser = Text()
 parser.feed(raw.decode('utf-8'))

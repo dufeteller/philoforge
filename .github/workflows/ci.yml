@@ -19,23 +19,23 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: '22'
-      - run: node --check website/dist/assets/spinoza.js
-      - run: node --check website/dist/assets/proof-map.js
-      - run: node --check website/dist/assets/theories.js
-      - run: node --check website/dist/assets/workshop.js
-      - run: node website/tests/theories.cjs
+      - run: node --check website/archive/pre-cv-2026-11-28/dist/assets/spinoza.js
+      - run: node --check website/archive/pre-cv-2026-11-28/dist/assets/proof-map.js
+      - run: node --check website/archive/pre-cv-2026-11-28/dist/assets/theories.js
+      - run: node --check website/archive/pre-cv-2026-11-28/dist/assets/workshop.js
+      - run: node website/archive/pre-cv-2026-11-28/tests/theories.cjs
       - run: node scripts/check-proof-registry.cjs
       - run: node scripts/check-ai-justice.cjs
       - run: node --check website/archive/ai-justice/assets/ai-justice.js
-      - run: node website/tests/ai-justice.cjs
+      - run: node website/archive/pre-cv-2026-11-28/tests/ai-justice.cjs
       - run: node scripts/check-ethics-coverage.cjs
       - run: node scripts/check-spinoza-review.cjs
-      - run: node --check website/dist/assets/review.js
-      - run: node website/tests/review.cjs
-      - run: node website/tests/spinoza.cjs
-      - run: node website/tests/i18n.cjs
-      - run: node --check website/dist/assets/ethics.js
-      - run: node website/tests/ethics.cjs
+      - run: node --check website/archive/pre-cv-2026-11-28/dist/assets/review.js
+      - run: node website/archive/pre-cv-2026-11-28/tests/review.cjs
+      - run: node website/archive/pre-cv-2026-11-28/tests/spinoza.cjs
+      - run: node website/archive/pre-cv-2026-11-28/tests/i18n.cjs
+      - run: node --check website/archive/pre-cv-2026-11-28/dist/assets/ethics.js
+      - run: node website/archive/pre-cv-2026-11-28/tests/ethics.cjs
   lean:
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -46,3 +46,20 @@ jobs:
           lake-package-directory: logic
       - run: |
           if rg '\bsorry\b|\badmit\b|^axiom ' logic/PhiloForge; then exit 1; fi
+
+  personal-website:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: website/package-lock.json
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: website
+      - run: npm run build
+        working-directory: website
+      - run: npm test
+        working-directory: website

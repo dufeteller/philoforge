@@ -1,0 +1,14 @@
+{
+  "name": "romain-dufetelle-website",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/editorial.test.mjs"
+  },
+  "devDependencies": {
+    "@fontsource/eb-garamond": "5.3.0",
+    "katex": "0.16.22"
+  }
+}

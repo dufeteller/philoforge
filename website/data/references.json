@@ -1,0 +1,93 @@
+{
+  "dufetelle-book": {
+    "author": "Romain Dufetelle",
+    "year": "2026",
+    "title": "Local Stochastic Volatility Models: Theory, Calibration and Numerical Methods",
+    "venue": "Working monograph · Zenodo · not peer reviewed",
+    "url": "https://doi.org/10.5281/zenodo.23647895"
+  },
+  "dufetelle-paper": {
+    "author": "Romain Dufetelle",
+    "year": "2026",
+    "title": "Weak existence and exact calibration of local stochastic volatility models",
+    "venue": "Working manuscript · Zenodo · not peer reviewed",
+    "url": "https://doi.org/10.5281/zenodo.23594980"
+  },
+  "brezis": {
+    "author": "Haim Brezis",
+    "year": "2011",
+    "title": "Functional Analysis, Sobolev Spaces and Partial Differential Equations",
+    "venue": "Springer, Universitext",
+    "url": "https://doi.org/10.1007/978-0-387-70914-7"
+  },
+  "stampacchia": {
+    "author": "Guido Stampacchia",
+    "year": "1965",
+    "title": "Le problème de Dirichlet pour les équations elliptiques du second ordre à coefficients discontinus",
+    "venue": "Annales de l’Institut Fourier 15(1), 189–257",
+    "url": "https://doi.org/10.5802/aif.204"
+  },
+  "revuz-yor": {
+    "author": "Daniel Revuz & Marc Yor",
+    "year": "1999",
+    "title": "Continuous Martingales and Brownian Motion",
+    "venue": "Springer, third edition",
+    "url": "https://doi.org/10.1007/978-3-662-06400-9"
+  },
+  "ito": {
+    "author": "Kiyosi Itô",
+    "year": "1944",
+    "title": "Stochastic Integral",
+    "venue": "Proceedings of the Imperial Academy 20(8), 519–524",
+    "url": "https://doi.org/10.3792/pia/1195572786"
+  },
+  "karatzas-shreve": {
+    "author": "Ioannis Karatzas & Steven E. Shreve",
+    "year": "1998",
+    "title": "Brownian Motion and Stochastic Calculus",
+    "venue": "Springer, second edition",
+    "url": "https://doi.org/10.1007/978-1-4612-0949-2"
+  },
+  "kallenberg": {
+    "author": "Olav Kallenberg",
+    "year": "2002",
+    "title": "Foundations of Modern Probability",
+    "venue": "Springer, second edition",
+    "url": "https://doi.org/10.1007/978-1-4757-4015-8"
+  },
+  "billingsley": {
+    "author": "Patrick Billingsley",
+    "year": "1999",
+    "title": "Convergence of Probability Measures",
+    "venue": "Wiley, second edition",
+    "url": "https://doi.org/10.1002/9780470316962"
+  },
+  "simon": {
+    "author": "Jacques Simon",
+    "year": "1986/1987",
+    "title": "Compact sets in the space Lᵖ(0,T;B)",
+    "venue": "Annali di Matematica Pura ed Applicata 146, 65–96; publisher record dated 1986, commonly cited as 1987",
+    "url": "https://doi.org/10.1007/BF01762360"
+  },
+  "afp": {
+    "author": "Luigi Ambrosio, Nicola Fusco & Diego Pallara",
+    "year": "2000",
+    "title": "Functions of Bounded Variation and Free Discontinuity Problems",
+    "venue": "Oxford University Press",
+    "url": "https://academic.oup.com/book/53762"
+  },
+  "trevisan": {
+    "author": "Dario Trevisan",
+    "year": "2016",
+    "title": "Well-posedness of multidimensional diffusion processes with weakly differentiable coefficients",
+    "venue": "Electronic Journal of Probability 21, article 22",
+    "url": "https://arxiv.org/abs/1507.01357"
+  },
+  "aronson": {
+    "author": "Donald G. Aronson",
+    "year": "1968",
+    "title": "Non-negative solutions of linear parabolic equations",
+    "venue": "Annali della Scuola Normale Superiore di Pisa 22, 607–694",
+    "url": "https://www.numdam.org/item/ASNSP_1968_3_22_4_607_0/"
+  }
+}

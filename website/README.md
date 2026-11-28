@@ -1,25 +1,43 @@
-# dufetelle.com
+# dufetelle.com — scientific curriculum and research
 
-The journal lives at `/`; `/philoforge/` presents Spinoza and AI justice as consecutive theory groups in a shared workshop. English is canonical, French optional. Source translations are maintained in `dist/assets/locales.js`; missing French content is hidden.
+The deployed site is a static scientific curriculum with a title-page composition,
+English/French navigation, education and experience, publications, computational
+projects and a catalogue of Lean-verified mathematical results.
 
-The workshop supports complete theories, premise groups and individual statements with tri-state checkboxes. Spinoza has 20 conditional results; AI justice has 32 (31 in its complete preset, one in the alternative H9 scenario). Explicit modeling conventions accompany the source entries.
+## Pages
 
-Lean checks the reconstruction in `logic/PhiloForge/Spinoza.lean`. The browser selects supported results; it does not execute Lean. The optional counterexample test is clearly labeled as user-added, not a Spinoza axiom. Shared selections use `philoforge.universe.v1`. On first use, the two older theory-specific selections are migrated without overwriting them. An explicit URL selection wins over storage, and saved empty selections remain empty.
+- `/`: curriculum, research manuscripts, selected mathematical results and contact.
+- `/lean/`: 55 result families, mathematical statements, attribution, references and
+  links to 71 audited Lean declarations. Classical results are not attributed to
+  the author of the formalization.
+- `/colophon/`: typography, licences and mathematical attribution policy.
+- `/cv/romain-dufetelle.pdf`: the supplied current CV.
 
-Cloudflare Worker: `portefolio`, custom domain `dufetelle.com`. Workers Builds deploys `main` with `npx wrangler@4.149.0 deploy --config website/wrangler.jsonc`. Preview builds are disabled.
+The existing LSV manuscript PDF path is retained. Retired `/philoforge/` URLs
+redirect to the title page. The previous site and its tests are preserved in
+`archive/pre-cv-2026-11-28/`, outside the deployed `dist/` directory.
 
-Checks: `node website/tests/spinoza.cjs`, `node website/tests/i18n.cjs`, and `lake build` from `logic/`.
+## Build and verification
 
-## Deduction map
+From this directory:
 
-Generate opens `/philoforge/map/` in a new tab with namespaced premise IDs (`spinoza:*`, `justice:*`) and language in its URL. Only Spinoza is exposed in the public map. The return link restores the exact selection. Legacy `?axioms=` map links still load as Spinoza selections. The map supports pointer dragging, pinch or wheel zoom, buttons, keyboard navigation, and node details. Known contradictions remain on the selection page; direct contradictory map URLs are rejected. A generated-link fallback is provided when browser popup handling interferes.
+```sh
+npm ci --ignore-scripts --no-audit --no-fund
+npm run build
+npm test
+```
 
-`dist/assets/theories.js` loads Spinoza for the public workshop; its optional second registry remains covered by archive tests. The browser only selects registered theorems. Known conflicts suppress results from the whole selection. Whole-theory presets exclude the optional Spinoza counterexample and the alternative H9 improvement scenario. Run `node website/tests/theories.cjs` for selection, ancestry, namespace, migration and URL checks.
+`data/lean-results.json` stores readable statements, exact Lean links and
+attribution. `data/lean-audit.json` records the audited theorem names.
+`data/references.json` stores the bibliography. `scripts/build.mjs` produces
+static HTML and pre-rendered KaTeX/MathML; no math script runs in the browser.
+The EB Garamond and KaTeX assets and their licences are served locally.
 
-The bridge registry is intentionally empty. A future cross-theory result requires an explicit mapping of concepts, named premises from both theories, a compiled Lean theorem and synchronized proof metadata. Displaying both theories together does not establish philosophical compatibility or derive a new theorem.
+## Deployment
 
-The complete Ethics library is served at `/philoforge/ethics/`. Its versioned source records live in `dist/data/ethics.json`; optional French statements in `dist/data/ethics-fr.json`. See `docs/spinoza-sources.md` for import and proof-status rules. Run `node website/tests/ethics.cjs` from the repository root. The source-only catalog does not affect the deduction engine.
+The existing Cloudflare Worker is `portefolio`, on custom domain `dufetelle.com`.
+Workers Builds deploys the repository's `main` branch with the existing command
+`npx wrangler@4.149.0 deploy --config website/wrangler.jsonc`. Generated assets
+are committed so that this build command remains valid.
 
-## AI, property and democratic justice
-
-The personal AI justice page and assets are archived in `archive/ai-justice/`, outside the deployed `dist/` directory. Their source checks remain available. The live registry loads only Spinoza and filters archived IDs out of saved selections and shared map links.
+See [VERIFICATION.md](VERIFICATION.md) for the checks and their limits.

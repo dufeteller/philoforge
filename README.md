@@ -1,3 +1,8 @@
+> The personal site at dufetelle.com is now a scientific curriculum and Lean
+> result catalogue. Its current sources and instructions are in [website/](website/README.md).
+> The former PhiloForge web interface is preserved under
+> `website/archive/pre-cv-2026-11-28/` and is not deployed.
+
 # PhiloForge
 
 A collaborative library of philosophical axioms, reusable theories, and custom universes.
