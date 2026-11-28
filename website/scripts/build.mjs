@@ -15,6 +15,7 @@ const math = (text, displayMode = false) => katex.renderToString(text, { display
 const rich = text => String(text).split(/(\$[^$]+\$)/g).map(t => t.startsWith('$') ? math(t.slice(1, -1)) : esc(t)).join('');
 const phrase = (en, fr, tag = 'span', attrs = '') => `<${tag} data-en="${esc(en)}" data-fr="${esc(fr)}" ${attrs}>${esc(en)}</${tag}>`;
 const github = 'https://github.com/dufeteller/lean-lsv';
+const paper = 'https://doi.org/10.5281/zenodo.23594980';
 const book = 'https://doi.org/10.5281/zenodo.23647895';
 
 const header = catalogue => `<a class="skip" href="#main">${phrase('Skip to content', 'Aller au contenu')}</a>
