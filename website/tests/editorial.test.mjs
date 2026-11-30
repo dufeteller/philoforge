@@ -58,7 +58,7 @@ test('The public site is English-only and contains no personal portfolio materia
   assert.doesNotMatch(html, /\.codex|\bCodex\b|weekly quota|budget remaining|tokens remaining|checkpoint|task remains/i);
   assert.ok(!html.includes('/Users/romain'));
   for (const pathName of ['cv', 'lean', 'colophon', 'papers']) assert.ok(!fs.existsSync(path.join(dist, pathName)));
-  assert.match(read('dist/_redirects'), /\/cv\/\* \/ 410/);
+  assert.doesNotMatch(read('dist/_redirects'), /\/cv(?:\/\*|\.pdf)? \/ 410/);
   assert.match(read('dist/_redirects'), /\/fr\/\* \/ 301/);
 });
 
