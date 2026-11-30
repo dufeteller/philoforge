@@ -25,3 +25,11 @@ main{max-width:var(--measure);margin:auto}.title-page{text-align:center;padding:
 
 /* Use one mathematical scale for prose and display, without shrinking equations. */
 main .katex{font-size:1em}.math-block{font-size:.95rem}.complete-theorem .math-block{font-size:.95rem}@media print{.math-block,.complete-theorem .math-block{font-size:10pt}}
+
+/* Chapter VII uses complete references, not the catalogue's two-column rows. */
+#references-citation ol.bibliography{list-style:decimal outside;margin:1.5rem 0;padding:0 0 0 1.7rem;border:0;width:100%;box-sizing:border-box}
+#references-citation .bibliography>li{display:list-item;margin:0 0 1.1rem;padding:0 0 0 .35rem;min-width:0;white-space:normal;overflow-wrap:normal;word-break:normal}
+#references-citation .bibliography>li::marker{font-size:.8rem;color:var(--muted)}
+#references-citation .bibliography>li>a{white-space:normal;overflow-wrap:break-word;word-break:normal}
+#references-citation .bibliography cite{font-style:italic}
+#references-citation .bibliography .small-note{display:block;margin-top:.25rem;font-size:.78rem;line-height:1.55}
