@@ -22,9 +22,9 @@
     "lean": [
       {
         "name": "LSV.weighted_products_L1",
-        "file": "LSV/WeightedProducts.lean",
-        "line": 126,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/WeightedProducts.lean#L126"
+        "file": "Foundations/MeasureTheory/WeightedProducts.lean",
+        "line": 135,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/Foundations/MeasureTheory/WeightedProducts.lean#L135"
       }
     ]
   },
@@ -53,14 +53,14 @@
       {
         "name": "LSV.entropy_vitali_Lp",
         "file": "LSV/EntropyVitali.lean",
-        "line": 182,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/EntropyVitali.lean#L182"
+        "line": 44,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/EntropyVitali.lean#L44"
       },
       {
         "name": "LSV.growth_uniformIntegrable",
         "file": "LSV/EntropyVitali.lean",
-        "line": 62,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/EntropyVitali.lean#L62"
+        "line": 17,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/EntropyVitali.lean#L17"
       }
     ]
   },
@@ -87,9 +87,9 @@
     "lean": [
       {
         "name": "LSV.global_entropy_L1",
-        "file": "LSV/GlobalEntropyConvergence.lean",
-        "line": 15,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/GlobalEntropyConvergence.lean#L15"
+        "file": "Foundations/MeasureTheory/GlobalEntropyConvergence.lean",
+        "line": 14,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/Foundations/MeasureTheory/GlobalEntropyConvergence.lean#L14"
       }
     ]
   },
@@ -117,15 +117,15 @@
     "lean": [
       {
         "name": "LSV.density_root_strong_convergence",
-        "file": "LSV/DensityRootStrongConvergence.lean",
-        "line": 48,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/DensityRootStrongConvergence.lean#L48"
+        "file": "Foundations/MeasureTheory/DensityRoots.lean",
+        "line": 59,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/Foundations/MeasureTheory/DensityRoots.lean#L59"
       },
       {
         "name": "LSV.same_density_all_root_limits",
-        "file": "LSV/DensityRootStrongConvergence.lean",
-        "line": 75,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/DensityRootStrongConvergence.lean#L75"
+        "file": "Foundations/MeasureTheory/DensityRoots.lean",
+        "line": 86,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/Foundations/MeasureTheory/DensityRoots.lean#L86"
       }
     ]
   },
@@ -155,14 +155,14 @@
       {
         "name": "LSV.weak_density_root_chain_closed",
         "file": "LSV/ClosedWeakRootChain.lean",
-        "line": 37,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/ClosedWeakRootChain.lean#L37"
+        "line": 15,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/ClosedWeakRootChain.lean#L15"
       },
       {
         "name": "LSV.weighted_dissipation_root_chain",
         "file": "LSV/ClosedWeakRootChain.lean",
-        "line": 65,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/ClosedWeakRootChain.lean#L65"
+        "line": 33,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/ClosedWeakRootChain.lean#L33"
       }
     ]
   },
@@ -190,9 +190,9 @@
     "lean": [
       {
         "name": "LSV.weak_nonnegative_derivative_zero_set",
-        "file": "LSV/WeakDensityZeroSet.lean",
-        "line": 52,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/WeakDensityZeroSet.lean#L52"
+        "file": "Foundations/Analysis/WeakDensityZeroSet.lean",
+        "line": 54,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/Foundations/Analysis/WeakDensityZeroSet.lean#L54"
       }
     ]
   },
@@ -219,9 +219,9 @@
     "lean": [
       {
         "name": "LSV.weak_product_integrable",
-        "file": "LSV/WeakProductRule.lean",
-        "line": 86,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/WeakProductRule.lean#L86"
+        "file": "Foundations/Analysis/WeakProductRule.lean",
+        "line": 88,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/Foundations/Analysis/WeakProductRule.lean#L88"
       }
     ]
   },
@@ -249,15 +249,15 @@
     "lean": [
       {
         "name": "LSV.weak_shifted_inverse",
-        "file": "LSV/WeakInverseQuotient.lean",
-        "line": 59,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/WeakInverseQuotient.lean#L59"
+        "file": "Foundations/Analysis/WeakInverseQuotient.lean",
+        "line": 62,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/Foundations/Analysis/WeakInverseQuotient.lean#L62"
       },
       {
         "name": "LSV.weak_quotient_positive_background",
-        "file": "LSV/WeakInverseQuotient.lean",
-        "line": 140,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/WeakInverseQuotient.lean#L140"
+        "file": "Foundations/Analysis/WeakInverseQuotient.lean",
+        "line": 143,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/Foundations/Analysis/WeakInverseQuotient.lean#L143"
       }
     ]
   },
@@ -284,9 +284,9 @@
     "lean": [
       {
         "name": "LSV.weak_marginal_derivative",
-        "file": "LSV/WeakMarginalDerivative.lean",
-        "line": 56,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/WeakMarginalDerivative.lean#L56"
+        "file": "Foundations/Analysis/WeakMarginalDerivative.lean",
+        "line": 58,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/Foundations/Analysis/WeakMarginalDerivative.lean#L58"
       }
     ]
   },
@@ -313,9 +313,9 @@
     "lean": [
       {
         "name": "LSV.weak_derivative_mollify",
-        "file": "LSV/WeakMollification.lean",
-        "line": 56,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/WeakMollification.lean#L56"
+        "file": "Foundations/Analysis/PlanarWeakMollification.lean",
+        "line": 96,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/Foundations/Analysis/PlanarWeakMollification.lean#L96"
       }
     ]
   },
@@ -343,15 +343,15 @@
     "lean": [
       {
         "name": "LSV.weak_dissipation_identification",
-        "file": "LSV/WeakDissipation.lean",
-        "line": 68,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/WeakDissipation.lean#L68"
+        "file": "Foundations/Analysis/QuadraticDissipation.lean",
+        "line": 71,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/Foundations/Analysis/QuadraticDissipation.lean#L71"
       },
       {
         "name": "LSV.quadratic_bound_representation",
-        "file": "LSV/WeakDissipation.lean",
-        "line": 41,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/WeakDissipation.lean#L41"
+        "file": "Foundations/Analysis/QuadraticDissipation.lean",
+        "line": 44,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/Foundations/Analysis/QuadraticDissipation.lean#L44"
       }
     ]
   },
@@ -378,9 +378,9 @@
     "lean": [
       {
         "name": "LSV.lpFunctional_exists_power_density_on_cover",
-        "file": "LSV/LpFunctionalGlobalRepresentation.lean",
-        "line": 17,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/LpFunctionalGlobalRepresentation.lean#L17"
+        "file": "Foundations/MeasureTheory/LpDuality/Global.lean",
+        "line": 19,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/Foundations/MeasureTheory/LpDuality/Global.lean#L19"
       }
     ]
   },
@@ -408,8 +408,8 @@
       {
         "name": "LSV.planarTaylorTranslationRemainder_L1",
         "file": "LSV/PlanarAdjointTaylorL1.lean",
-        "line": 33,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/PlanarAdjointTaylorL1.lean#L33"
+        "line": 41,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/PlanarAdjointTaylorL1.lean#L41"
       }
     ]
   },
@@ -438,7 +438,7 @@
         "name": "LSV.distribution_entropy_global_BV",
         "file": "LSV/GlobalDistributionBV.lean",
         "line": 38,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/GlobalDistributionBV.lean#L38"
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/GlobalDistributionBV.lean#L38"
       }
     ]
   },
@@ -465,9 +465,9 @@
     "lean": [
       {
         "name": "LSV.entropy_entry_from_energy_BV",
-        "file": "LSV/BVEntropyEnergyEntry.lean",
+        "file": "Foundations/Analysis/BVEntropyEnergyEntry.lean",
         "line": 12,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/BVEntropyEnergyEntry.lean#L12"
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/Foundations/Analysis/BVEntropyEnergyEntry.lean#L12"
       }
     ]
   },
@@ -495,15 +495,15 @@
     "lean": [
       {
         "name": "LSV.entropy_terminal_finite_trace",
-        "file": "LSV/BVEntropyEndpointTraces.lean",
-        "line": 12,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/BVEntropyEndpointTraces.lean#L12"
+        "file": "Foundations/Analysis/BVEndpointTraces.lean",
+        "line": 13,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/Foundations/Analysis/BVEndpointTraces.lean#L13"
       },
       {
         "name": "LSV.corrected_entropy_extended_traces",
-        "file": "LSV/BVEntropyEndpointTraces.lean",
-        "line": 60,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/BVEntropyEndpointTraces.lean#L60"
+        "file": "Foundations/Analysis/BVEndpointTraces.lean",
+        "line": 61,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/Foundations/Analysis/BVEndpointTraces.lean#L61"
       }
     ]
   },
@@ -534,13 +534,13 @@
         "name": "LSV.SelectedFiniteDensitySequence.density_strong_subsequence",
         "file": "LSV/ActualDensityStrongCompactness.lean",
         "line": 52,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/ActualDensityStrongCompactness.lean#L52"
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/ActualDensityStrongCompactness.lean#L52"
       },
       {
         "name": "LSV.SmoothPeriodicScalarCurve.exists_actual_density_strong_subsequence",
         "file": "LSV/ActualDensityStrongCompactness.lean",
         "line": 81,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/ActualDensityStrongCompactness.lean#L81"
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/ActualDensityStrongCompactness.lean#L81"
       }
     ]
   },
@@ -569,14 +569,14 @@
       {
         "name": "LSV.SelectedFiniteDensitySequence.torusMoment_riesz_probability",
         "file": "LSV/ConstructedTorusProbabilityCurve.lean",
-        "line": 11,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/ConstructedTorusProbabilityCurve.lean#L11"
+        "line": 14,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/ConstructedTorusProbabilityCurve.lean#L14"
       },
       {
         "name": "LSV.SelectedFiniteDensitySequence.torusLaw_continuous",
         "file": "LSV/ConstructedTorusProbabilityCurve.lean",
-        "line": 36,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/ConstructedTorusProbabilityCurve.lean#L36"
+        "line": 34,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/ConstructedTorusProbabilityCurve.lean#L34"
       }
     ]
   },
@@ -603,9 +603,9 @@
     "lean": [
       {
         "name": "LSV.riccati_uniform_entry",
-        "file": "LSV/RiccatiUniformEntry.lean",
+        "file": "Foundations/Analysis/RiccatiComparison.lean",
         "line": 68,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/RiccatiUniformEntry.lean#L68"
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/Foundations/Analysis/RiccatiComparison.lean#L68"
       }
     ]
   },
@@ -633,8 +633,8 @@
       {
         "name": "LSV.conditionalExpectation_of_pair_law",
         "file": "LSV/ConditionalExpectationLawTransport.lean",
-        "line": 11,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/ConditionalExpectationLawTransport.lean#L11"
+        "line": 14,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/ConditionalExpectationLawTransport.lean#L14"
       }
     ]
   },
@@ -661,9 +661,9 @@
     "lean": [
       {
         "name": "LSV.probability_calibrated_ratio_moments",
-        "file": "LSV/ProbabilityCalibratedRatioMoments.lean",
-        "line": 13,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/ProbabilityCalibratedRatioMoments.lean#L13"
+        "file": "Foundations/MeasureTheory/NormalizedRatioMoments.lean",
+        "line": 17,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/Foundations/MeasureTheory/NormalizedRatioMoments.lean#L17"
       }
     ]
   },
@@ -691,8 +691,8 @@
       {
         "name": "LSV.conditional_variance_bounded_price_multiplier",
         "file": "LSV/ConditionalVarianceMultiplier.lean",
-        "line": 38,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/ConditionalVarianceMultiplier.lean#L38"
+        "line": 36,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/ConditionalVarianceMultiplier.lean#L36"
       }
     ]
   },
@@ -720,9 +720,9 @@
     "lean": [
       {
         "name": "LSV.Calibration.flux_L1_tendsto",
-        "file": "LSV/CalibratedFluxConvergence.lean",
-        "line": 121,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/CalibratedFluxConvergence.lean#L121"
+        "file": "Foundations/MeasureTheory/CalibratedFluxConvergence.lean",
+        "line": 127,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/Foundations/MeasureTheory/CalibratedFluxConvergence.lean#L127"
       }
     ]
   },
@@ -750,9 +750,9 @@
     "lean": [
       {
         "name": "LSV.unbounded_mixed_flux_L1_tendsto",
-        "file": "LSV/UnboundedMixedFluxConvergence.lean",
-        "line": 63,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/UnboundedMixedFluxConvergence.lean#L63"
+        "file": "Foundations/MeasureTheory/UnboundedMixedDensityConvergence.lean",
+        "line": 69,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/Foundations/MeasureTheory/UnboundedMixedDensityConvergence.lean#L69"
       }
     ]
   },
@@ -780,15 +780,15 @@
     "lean": [
       {
         "name": "LSV.Calibration.completedConditionalMoment_measurable",
-        "file": "LSV/BorelCompletedCalibration.lean",
-        "line": 23,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/BorelCompletedCalibration.lean#L23"
+        "file": "Foundations/MeasureTheory/BorelCompletedCalibration.lean",
+        "line": 34,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/Foundations/MeasureTheory/BorelCompletedCalibration.lean#L34"
       },
       {
         "name": "LSV.Calibration.completedConditionalMoment_calibration",
-        "file": "LSV/BorelCompletedCalibration.lean",
-        "line": 80,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/BorelCompletedCalibration.lean#L80"
+        "file": "Foundations/MeasureTheory/BorelCompletedCalibration.lean",
+        "line": 91,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/Foundations/MeasureTheory/BorelCompletedCalibration.lean#L91"
       }
     ]
   },
@@ -817,7 +817,7 @@
         "name": "LSV.OriginalLSVCoefficientValues.scalarSDE_exists_strong_solution",
         "file": "LSV/ScalarStrongExistence.lean",
         "line": 51,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/ScalarStrongExistence.lean#L51"
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/ScalarStrongExistence.lean#L51"
       }
     ]
   },
@@ -846,7 +846,7 @@
         "name": "LSV.OriginalLSVCoefficientValues.scalarSDE_pathwise_unique_of_brownian",
         "file": "LSV/ScalarWeakExistenceUniqueness.lean",
         "line": 15,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/ScalarWeakExistenceUniqueness.lean#L15"
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/ScalarWeakExistenceUniqueness.lean#L15"
       }
     ]
   },
@@ -875,7 +875,7 @@
         "name": "LSV.OriginalLSVCoefficientValues.scalarApproximation_strong_L2_convergence",
         "file": "LSV/ScalarApproximationStability.lean",
         "line": 24,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/ScalarApproximationStability.lean#L24"
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/ScalarApproximationStability.lean#L24"
       }
     ]
   },
@@ -904,7 +904,7 @@
         "name": "LSV.scalar_fokkerPlanck_probability_curve_unique",
         "file": "LSV/ScalarFokkerPlanckUniqueness.lean",
         "line": 16,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/ScalarFokkerPlanckUniqueness.lean#L16"
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/ScalarFokkerPlanckUniqueness.lean#L16"
       }
     ]
   },
@@ -934,7 +934,7 @@
         "name": "LSV.SmoothPeriodicScalarCurve.score_all_moments_uniform",
         "file": "LSV/ScalarScoreAllMoments.lean",
         "line": 66,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/ScalarScoreAllMoments.lean#L66"
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/ScalarScoreAllMoments.lean#L66"
       }
     ]
   },
@@ -964,7 +964,7 @@
         "name": "LSV.OriginalLSVCoefficientValues.scalarEuler_exists_positive_gaussian_density",
         "file": "LSV/ScalarEulerPositiveGaussianDensity.lean",
         "line": 57,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/ScalarEulerPositiveGaussianDensity.lean#L57"
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/ScalarEulerPositiveGaussianDensity.lean#L57"
       }
     ]
   },
@@ -993,7 +993,7 @@
         "name": "LSV.OriginalLSVCoefficientValues.classical_actual_uniform_gaussian",
         "file": "LSV/Classical/OriginalUniformGaussian.lean",
         "line": 58,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/Classical/OriginalUniformGaussian.lean#L58"
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/Classical/OriginalUniformGaussian.lean#L58"
       }
     ]
   },
@@ -1022,7 +1022,7 @@
         "name": "LSV.OriginalLSVCoefficientValues.WholeSpaceDensityCurve.normalizedEulerGaussianSource_uniform_derivative_envelope",
         "file": "LSV/Classical/WholeSpaceGaussianEulerProfileEnvelope.lean",
         "line": 20,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/Classical/WholeSpaceGaussianEulerProfileEnvelope.lean#L20"
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/Classical/WholeSpaceGaussianEulerProfileEnvelope.lean#L20"
       }
     ]
   },
@@ -1050,15 +1050,15 @@
     "lean": [
       {
         "name": "LSV.volterra_zero_of_short_interval_mass",
-        "file": "LSV/ScalarVolterraUniqueness.lean",
+        "file": "Foundations/Analysis/VolterraComparison.lean",
         "line": 45,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/ScalarVolterraUniqueness.lean#L45"
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/Foundations/Analysis/VolterraComparison.lean#L45"
       },
       {
         "name": "LSV.volterra_half_power_zero",
-        "file": "LSV/ScalarVolterraUniqueness.lean",
-        "line": 123,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/ScalarVolterraUniqueness.lean#L123"
+        "file": "Foundations/Analysis/VolterraComparison.lean",
+        "line": 172,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/Foundations/Analysis/VolterraComparison.lean#L172"
       }
     ]
   },
@@ -1087,14 +1087,14 @@
       {
         "name": "LSV.smoothedFactorDrift_uniform_one_sided",
         "file": "LSV/ConcreteDriftApproximation.lean",
-        "line": 128,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/ConcreteDriftApproximation.lean#L128"
+        "line": 131,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/ConcreteDriftApproximation.lean#L131"
       },
       {
         "name": "LSV.smoothedFactorDrift_ae_tendsto",
         "file": "LSV/ConcreteDriftApproximation.lean",
-        "line": 157,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/ConcreteDriftApproximation.lean#L157"
+        "line": 162,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/ConcreteDriftApproximation.lean#L162"
       }
     ]
   },
@@ -1125,13 +1125,13 @@
         "name": "LSV.TorusLSVData.centered_entropy_inequality",
         "file": "LSV/TorusEntropy.lean",
         "line": 236,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/TorusEntropy.lean#L236"
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/TorusEntropy.lean#L236"
       },
       {
         "name": "LSV.TorusLSVData.centered_entropy_inequality_price_independent",
         "file": "LSV/TorusEntropy.lean",
-        "line": 402,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/TorusEntropy.lean#L402"
+        "line": 405,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/TorusEntropy.lean#L405"
       }
     ]
   },
@@ -1162,13 +1162,13 @@
         "name": "LSV.SmoothEntropyCurve.entropy_derivative",
         "file": "LSV/TimeEntropy.lean",
         "line": 127,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/TimeEntropy.lean#L127"
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/TimeEntropy.lean#L127"
       },
       {
         "name": "LSV.SmoothEntropyCurve.classical_entropy_inequality",
         "file": "LSV/TimeEntropy.lean",
         "line": 166,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/TimeEntropy.lean#L166"
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/TimeEntropy.lean#L166"
       }
     ]
   },
@@ -1198,7 +1198,7 @@
         "name": "LSV.PeriodicLSVCoefficients.finite_periodic_probability_step",
         "file": "LSV/FinitePeriodicStep.lean",
         "line": 88,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/FinitePeriodicStep.lean#L88"
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/FinitePeriodicStep.lean#L88"
       }
     ]
   },
@@ -1228,7 +1228,7 @@
         "name": "LSV.SmoothPeriodicScalarCurve.exists_periodic_probability_curve",
         "file": "LSV/PeriodicProbabilityCurveExistence.lean",
         "line": 15,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/PeriodicProbabilityCurveExistence.lean#L15"
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/PeriodicProbabilityCurveExistence.lean#L15"
       }
     ]
   },
@@ -1256,15 +1256,15 @@
     "lean": [
       {
         "name": "LSV.continuous_martingale_square_maximal",
-        "file": "LSV/DoobL2Continuous.lean",
-        "line": 65,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/DoobL2Continuous.lean#L65"
+        "file": "Foundations/Probability/DoobL2Continuous.lean",
+        "line": 72,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/Foundations/Probability/DoobL2Continuous.lean#L72"
       },
       {
         "name": "LSV.continuous_martingale_maximal_probability",
-        "file": "LSV/DoobL2Continuous.lean",
-        "line": 101,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/DoobL2Continuous.lean#L101"
+        "file": "Foundations/Probability/DoobL2Continuous.lean",
+        "line": 108,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/Foundations/Probability/DoobL2Continuous.lean#L108"
       }
     ]
   },
@@ -1293,7 +1293,7 @@
         "name": "LSV.OriginalLSVCoefficientValues.continuous_bounded_speed_clock_fourth_bound",
         "file": "LSV/ContinuousMartingaleLipschitzClockFourth.lean",
         "line": 111,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/ContinuousMartingaleLipschitzClockFourth.lean#L111"
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/ContinuousMartingaleLipschitzClockFourth.lean#L111"
       }
     ]
   },
@@ -1320,9 +1320,9 @@
     "lean": [
       {
         "name": "LSV.OriginalLSVCoefficientValues.finiteHorizonBrownian_of_continuous_unit_clock",
-        "file": "LSV/LocalizedLevyCharacterization.lean",
-        "line": 76,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/LocalizedLevyCharacterization.lean#L76"
+        "file": "LSV/Probability/LevyCharacterization.lean",
+        "line": 47,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/Probability/LevyCharacterization.lean#L47"
       }
     ]
   },
@@ -1350,8 +1350,8 @@
       {
         "name": "LSV.gaussian_independent_of_tested_characteristic",
         "file": "LSV/GaussianCharacteristicIndependence.lean",
-        "line": 66,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/GaussianCharacteristicIndependence.lean#L66"
+        "line": 63,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/GaussianCharacteristicIndependence.lean#L63"
       }
     ]
   },
@@ -1381,7 +1381,7 @@
         "name": "LSV.OriginalLSVCoefficientValues.IsUniformGridItoIntegral.isometry",
         "file": "LSV/UniformGridItoIsometry.lean",
         "line": 67,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/UniformGridItoIsometry.lean#L67"
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/UniformGridItoIsometry.lean#L67"
       }
     ]
   },
@@ -1410,7 +1410,7 @@
         "name": "LSV.OriginalLSVCoefficientValues.local_drivers_exists_global_brownian_reconstruction",
         "file": "LSV/LocalizedGlobalBrownianReconstruction.lean",
         "line": 18,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/LocalizedGlobalBrownianReconstruction.lean#L18"
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/LocalizedGlobalBrownianReconstruction.lean#L18"
       }
     ]
   },
@@ -1439,7 +1439,7 @@
         "name": "LSV.OriginalLSVCoefficientValues.local_martingale_exists_regular_continuous_version",
         "file": "LSV/LocalMartingaleContinuousVersion.lean",
         "line": 16,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/LocalMartingaleContinuousVersion.lean#L16"
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/LocalMartingaleContinuousVersion.lean#L16"
       }
     ]
   },
@@ -1467,8 +1467,8 @@
       {
         "name": "LSV.OriginalLSVCoefficientValues.continuous_martingale_stopped_condExp",
         "file": "LSV/LocalizedOptionalSamplingL1.lean",
-        "line": 62,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/LocalizedOptionalSamplingL1.lean#L62"
+        "line": 63,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/LocalizedOptionalSamplingL1.lean#L63"
       }
     ]
   },
@@ -1496,8 +1496,8 @@
       {
         "name": "LSV.OriginalLSVCoefficientValues.continuous_local_martingale_pair_common_bounded_stops",
         "file": "LSV/ContinuousMartingalePairBoundedStops.lean",
-        "line": 63,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/ContinuousMartingalePairBoundedStops.lean#L63"
+        "line": 129,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/ContinuousMartingalePairBoundedStops.lean#L129"
       }
     ]
   },
@@ -1525,8 +1525,8 @@
       {
         "name": "LSV.OriginalLSVCoefficientValues.martingalePrimitiveProduct_martingale",
         "file": "LSV/MartingalePrimitiveProduct.lean",
-        "line": 160,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/MartingalePrimitiveProduct.lean#L160"
+        "line": 270,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/MartingalePrimitiveProduct.lean#L270"
       }
     ]
   },
@@ -1554,8 +1554,8 @@
       {
         "name": "LSV.OriginalLSVCoefficientValues.planar_smooth_generator_local_martingale_of_compact_tests",
         "file": "LSV/PlanarCompactTestLocalization.lean",
-        "line": 167,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/PlanarCompactTestLocalization.lean#L167"
+        "line": 218,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/PlanarCompactTestLocalization.lean#L218"
       }
     ]
   },
@@ -1582,9 +1582,9 @@
     "lean": [
       {
         "name": "LSV.continuousPath_isTight_of_fourth_moment",
-        "file": "LSV/ContinuousPathMomentTightness.lean",
-        "line": 102,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/ContinuousPathMomentTightness.lean#L102"
+        "file": "Foundations/Probability/ContinuousPathTightness.lean",
+        "line": 167,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/Foundations/Probability/ContinuousPathTightness.lean#L167"
       }
     ]
   },
@@ -1612,8 +1612,8 @@
       {
         "name": "LSV.isTight_of_uniform_approximation_in_probability",
         "file": "LSV/TightnessUniformApproximation.lean",
-        "line": 42,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/TightnessUniformApproximation.lean#L42"
+        "line": 21,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/TightnessUniformApproximation.lean#L21"
       }
     ]
   },
@@ -1642,14 +1642,14 @@
       {
         "name": "LSV.nonnegative_local_martingale_supermartingale",
         "file": "LSV/NonnegativeLocalSupermartingale.lean",
-        "line": 15,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/NonnegativeLocalSupermartingale.lean#L15"
+        "line": 23,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/NonnegativeLocalSupermartingale.lean#L23"
       },
       {
         "name": "LSV.nonnegative_local_martingale_of_constant_expectation",
         "file": "LSV/NonnegativeLocalSupermartingale.lean",
-        "line": 81,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/NonnegativeLocalSupermartingale.lean#L81"
+        "line": 36,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/NonnegativeLocalSupermartingale.lean#L36"
       }
     ]
   },
@@ -1677,8 +1677,8 @@
       {
         "name": "LSV.local_martingale_add_initial",
         "file": "LSV/LocalMartingaleInitialShift.lean",
-        "line": 13,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/LocalMartingaleInitialShift.lean#L13"
+        "line": 14,
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/LocalMartingaleInitialShift.lean#L14"
       }
     ]
   },
@@ -1708,13 +1708,13 @@
         "name": "LSV.FiniteHorizonBrownian.indep_initial_path",
         "file": "LSV/BrownianInputLaw.lean",
         "line": 30,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/BrownianInputLaw.lean#L30"
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/BrownianInputLaw.lean#L30"
       },
       {
         "name": "LSV.FiniteHorizonBrownian.input_identDistrib",
         "file": "LSV/BrownianInputLaw.lean",
         "line": 40,
-        "url": "https://github.com/dufeteller/lean-lsv/blob/main/LSV/BrownianInputLaw.lean#L40"
+        "url": "https://github.com/dufeteller/dufetelle-math/blob/v1.0.0/LSV/BrownianInputLaw.lean#L40"
       }
     ]
   }

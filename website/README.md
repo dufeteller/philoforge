@@ -1,25 +1,10 @@
-# dufetelle.com — scientific curriculum and research
+# DufetelleMath official website
 
-The deployed site is a static scientific curriculum with a title-page composition,
-English/French navigation, education and experience, publications, computational
-projects and a catalogue of Lean-verified mathematical results.
+This folder contains the English scientific portal for [DufetelleMath](https://github.com/dufeteller/dufetelle-math), a formal mathematics library in Lean 4.
 
-## Pages
-
-- `/`: curriculum, research manuscripts, selected mathematical results and contact.
-- `/lean/`: 55 result families, mathematical statements, attribution, references and
-  links to 71 audited Lean declarations. Classical results are not attributed to
-  the author of the formalization.
-- `/colophon/`: typography, licences and mathematical attribution policy.
-- `/cv/romain-dufetelle.pdf`: the supplied current CV.
-
-The existing LSV manuscript PDF path is retained. Retired `/philoforge/` URLs
-redirect to the title page. The previous site and its tests are preserved in
-`archive/pre-cv-2026-11-28/`, outside the deployed `dist/` directory.
+The single-page edition uses the site's established scientific-book composition, EB Garamond typography, paper palette, Roman-numbered chapters, contents, mathematical frontispiece, KaTeX equations, transitions and colophon. It links to the versioned source, release, scientific guide and generated doc-gen4 reference without reproducing the API documentation.
 
 ## Build and verification
-
-From this directory:
 
 ```sh
 npm ci --ignore-scripts --no-audit --no-fund
@@ -27,17 +12,8 @@ npm run build
 npm test
 ```
 
-`data/lean-results.json` stores readable statements, exact Lean links and
-attribution. `data/lean-audit.json` records the audited theorem names.
-`data/references.json` stores the bibliography. `scripts/build.mjs` produces
-static HTML and pre-rendered KaTeX/MathML; no math script runs in the browser.
-The EB Garamond and KaTeX assets and their licences are served locally.
+The build produces static English HTML, locally served EB Garamond and KaTeX assets, pre-rendered HTML/MathML equations, a sitemap, redirects and security headers. Result declarations link to the immutable `v1.0.0` source tag. The result and audit data are copied from the qualified public release.
 
 ## Deployment
 
-The existing Cloudflare Worker is `portefolio`, on custom domain `dufetelle.com`.
-Workers Builds deploys the repository's `main` branch with the existing command
-`npx wrangler@4.149.0 deploy --config website/wrangler.jsonc`. Generated assets
-are committed so that this build command remains valid.
-
-See [VERIFICATION.md](VERIFICATION.md) for the checks and their limits.
+The existing Cloudflare Worker is `portefolio` on the `dufetelle.com` custom domain. Cloudflare Workers Builds deploys `dufeteller/philoforge` from `main` with `website/wrangler.jsonc`. The checked-in `dist/` folder is the deployable static asset directory.

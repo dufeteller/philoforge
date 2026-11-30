@@ -1,3 +1,14 @@
+/cv / 410
+/cv/* / 410
+/cv.pdf / 410
+/lean /#principal-theorems 301
+/lean/* /#principal-theorems 301
+/colophon /#references-citation 301
+/colophon/* /#references-citation 301
+/fr / 301
+/fr/* / 301
+/en / 301
+/en/* / 301
 /philoforge / 301
 /philoforge/* / 301
-/cv.pdf /cv/romain-dufetelle.pdf 301
+/papers/dufetelle-weak-existence-exact-calibration-lsv.pdf https://zenodo.org/records/23594980 301
