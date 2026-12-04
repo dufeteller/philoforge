@@ -12,7 +12,7 @@ npm run build
 npm test
 ```
 
-The build produces static English HTML, locally served EB Garamond and KaTeX assets, pre-rendered HTML/MathML equations, a sitemap, redirects and security headers. Result declarations link to the immutable `v1.0.0` source tag. The result and audit data are copied from the qualified public release.
+The build produces static English HTML, locally served EB Garamond and KaTeX assets, pre-rendered HTML/MathML equations, a sitemap, redirects and security headers. The release catalogue and audit data correspond to the immutable `v1.0.0` tag. The Heston theorem and updated guides link to the separate immutable repository revision pinned in `scripts/build.mjs`.
 
 ## Deployment
 

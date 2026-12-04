@@ -7,7 +7,7 @@ export function existenceTheorem({ math, phrase, reference, github }) {
   const p = (en, fr) => `<p>${phrase(en, fr)}</p>`;
   return `<article class="selected-theorem complete-theorem" id="calibrated-existence" aria-labelledby="existence-title">
 <p class="theorem-origin">${phrase('LSV existence theorem · Romain Dufetelle', 'Théorème d’existence LSV · Romain Dufetelle')}</p>
-<h3 id="existence-title">${phrase('Calibrated weak existence', 'Existence faible calibrée')}</h3>
+<h3 id="existence-title">${phrase('Calibrated weak existence for G0', 'Existence faible calibrée')}</h3>
 <p class="text-links"><a href="${github}/blob/v1.0.0/LSV/MainTheorems/CalibratedWeakExistence.lean#L101"><code>calibrated_weak_existence</code></a><a href="${github}/blob/v1.0.0/LSV/MainTheorems/CalibratedWeakExistence.lean#L124"><code>calibrated_weak_existence_point</code></a></p>
 ${p('The following is the mathematical statement of the Lean theorem, with its input structures and conclusions written out. It concerns a real-valued factor and the exact conditional-expectation quotient.', 'Voici l’énoncé mathématique du théorème Lean, avec les hypothèses de ses structures d’entrée et ses conclusions explicitées. Il concerne un facteur réel et le quotient exact d’espérance conditionnelle.')}
 <p>${phrase('Fix', 'Fixons')} ${m(String.raw`T>0`)} ${phrase('and a probability law', 'et une loi de probabilité')} ${m(String.raw`\mu_0`)} ${phrase('on', 'sur')} ${m(String.raw`\mathbb R^2`)}. ${phrase('Let the following coefficients be Borel measurable:', 'Les coefficients suivants sont boréliens :')}</p>

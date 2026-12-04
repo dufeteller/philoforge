@@ -74,6 +74,20 @@ test('The calibrated theorem displays its hypotheses, conclusions and release de
   assert.match(html, /does not assert uniqueness or strong existence/);
 });
 
+test('The Heston statement and approximation result have separate scopes and source links', () => {
+  const html = read('dist/index.html');
+  assert.match(html, /href="#heston-lsv"/);
+  const start = html.indexOf('<article class="selected-theorem complete-theorem" id="heston-lsv"');
+  assert.ok(start >= 0);
+  const theorem = html.slice(start, html.indexOf('</article>', start));
+  assert.match(theorem, /HestonCalibratedWeakExistence\.lean#L17/);
+  assert.match(theorem, /HestonCalibratedWeakExistence\.lean#L31/);
+  assert.match(theorem, /PathTightness\.lean#L598/);
+  assert.match(theorem, /logarithmic factor coordinate/);
+  assert.match(theorem, /Hypotheses and conclusions/);
+  assert.ok(theorem.includes(String.raw`1<r<2\nu/(1+\nu)`.replaceAll('<', '&lt;')));
+});
+
 test('The mathematics renders locally and the generated pages have valid local references', () => {
   const html = read('dist/index.html');
   assert.ok((html.match(/class="katex-display"/g) || []).length >= 5);
